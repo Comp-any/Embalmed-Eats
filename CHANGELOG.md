@@ -2,6 +2,10 @@
 
 Each version's section becomes its GitHub release notes, and from there its changelog on the Mod DB.
 
+## 1.2.3
+
+- **For Vintage Story 1.22.8.** Nothing in the mod has changed since 1.2.2: this version is there so the Mod DB can list it for 1.22.8. It still works on 1.22.0 and later.
+
 ## 1.2.2
 
 - Fixed: with Vintage Creation installed, taking items from the Vintage Creation creative tab could give you the wrong item. Vintage Creation added its tab to Embalmed Eats' preserved-food lists on your game but not on the server, so the tab had 25 entries on your game and 5 on the server (Vintage Doctor showed this as a problem). Embalmed Eats now keeps the creative tabs of the foods it preserves exactly as the server sent them, whatever another mod changes on your game. Vintage Creation 0.44.1 also stops doing it.
