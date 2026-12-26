@@ -1,0 +1,16 @@
+{
+  "Sessions": [
+    {
+      "Time": "2026-12-26 03:00",
+      "GameVersion": "1.22.7",
+      "Mods": {
+        "embalmedeats": "1.2.3",
+        "vintagedoctor": "1.14.0"
+      },
+      "CleanExit": true,
+      "ClosedBy": null,
+      "ClosedWhy": null
+    }
+  ],
+  "CrashLogBytes": 0
+}

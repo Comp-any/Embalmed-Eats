@@ -1,0 +1,18 @@
+total 9268
+drwxr-xr-x  5 runner runner    4096 Dec 26 02:59 .
+drwxr-xr-x 10 runner runner    4096 Dec 26 02:59 ..
+drwxr-xr-x  2 runner runner    4096 Dec 26 02:59 Lib
+drwxr-xr-x  2 runner runner    4096 Dec 26 02:59 Mods
+-rw-r--r--  1 runner runner 2151424 Dec 21 17:19 VintagestoryAPI.dll
+-rw-r--r--  1 runner runner  790340 Dec 21 17:19 VintagestoryAPI.pdb
+-rw-r--r--  1 runner runner 2119676 Dec 21 17:19 VintagestoryAPI.xml
+-rw-r--r--  1 runner runner 3050496 Dec 21 17:19 VintagestoryLib.dll
+-rw-r--r--  1 runner runner 1092848 Dec 21 17:19 VintagestoryLib.pdb
+-rwxr-xr-x  1 runner runner   78256 Dec 21 17:19 VintagestoryServer
+-rw-r--r--  1 runner runner   34090 Dec 21 17:19 VintagestoryServer.deps.json
+-rw-r--r--  1 runner runner   94208 Dec 21 17:19 VintagestoryServer.dll
+-rw-r--r--  1 runner runner   13440 Dec 21 17:19 VintagestoryServer.pdb
+-rw-r--r--  1 runner runner     383 Dec 21 17:19 VintagestoryServer.runtimeconfig.json
+drwxr-xr-x  5 runner runner    4096 Dec 26 02:59 assets
+-rw-r--r--  1 runner runner   10456 Dec 21 17:19 credits.txt
+-rwxr-xr-x  1 runner runner   11705 Dec 21 17:19 server.sh

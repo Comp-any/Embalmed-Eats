@@ -1,0 +1,4 @@
+26.12.2026 03:02:05 [Server Notification] Handling Console Command /doctor fix bus:embalmedeats:cure all
+26.12.2026 03:02:05 [Server Notification] [Embalmed Eats] Vintage Doctor fix embalmedeats:cure (all): Cured 0 player(s).
+26.12.2026 03:02:05 [Server Notification] [vintagedoctor] Fix 'bus:embalmedeats:cure' (all) asked for by the console: Cured 0 player(s).
+26.12.2026 03:02:05 [Server Notification] Cured 0 player(s).
