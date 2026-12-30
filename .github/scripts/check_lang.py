@@ -4,6 +4,10 @@
 Finds T(lang, "key"...) / DoctorText.T(..., "key"...) (texts "embalmedeats:doctor-<key>") and
 Lang.Get/GetL/HasTranslation("embalmedeats:<key>") in the C# code. Keys put together at run time ("doctor-reason-" + reason) are checked by the self-test instead.
 Also checks that a text's {n} places are no more than the arguments passed, where the call is on one line.
+And that no text, and no string in the code, has a character the game's fonts can't draw (game-font-chars.txt,
+the same list as Vintage Doctor's and Base's): the game has no second font to fall back on, so arrows, ticks,
+warning signs and small triangles are empty boxes in chat and windows on many computers. A line of code ending in
+"font-ok: why" is let be (Vintage Doctor's marks in what it is sent: it draws those itself).
 Exit 1 when something is missing.
 """
 import json
@@ -47,6 +51,33 @@ for cs in sorted((root / "src").rglob("*.cs")):
         seen += 1
         if key not in lang:
             problems.append(f"{where}: missing text {key}")
+
+# Characters the game can draw
+drawable = set("\n\t")
+for line in (root / ".github/scripts/game-font-chars.txt").read_text(encoding="utf-8").splitlines():
+    if line.startswith("#"):
+        continue
+    for word in line.split():
+        first, _, last = word.partition("-")
+        drawable.update(chr(c) for c in range(int(first, 16), int(last or first, 16) + 1))
+
+
+def undrawable(text):
+    return ", ".join(sorted({f"'{c}' U+{ord(c):04X}" for c in text if c not in drawable}))
+
+
+literal = re.compile(r'"((?:[^"\\]|\\.)*)"')
+for key, value in lang.items():
+    if bad := undrawable(value):
+        problems.append(f"lang {key}: {bad} can't be drawn by the game (an empty box)")
+for cs in sorted((root / "src").rglob("*.cs")):
+    where = cs.relative_to(root)
+    for n, line in enumerate(cs.read_text(encoding="utf-8").splitlines(), 1):
+        code = line.split("//")[0] if "font-ok:" not in line else ""
+        for s in literal.findall(code):
+            s = re.sub(r"\\u([0-9A-Fa-f]{4})", lambda m: chr(int(m.group(1), 16)), s)
+            if bad := undrawable(s):
+                problems.append(f"{where}:{n}: {bad} can't be drawn by the game (an empty box); end the line with // font-ok: why if it never reaches the screen as it is")
 
 print(f"{seen} text uses checked against {len(lang)} texts")
 for p in problems:

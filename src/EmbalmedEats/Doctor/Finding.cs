@@ -59,12 +59,25 @@ public class Finding
         return this;
     }
 
+    /// <summary>
+    /// The mark Vintage Doctor's own reports use, for the lines of a page we send it. The doctor reads these and draws
+    /// them itself (as a shape, or as plain text: many computers' fonts have no ticks or warning signs).
+    /// </summary>
     public static string Mark(Level level) => level switch
     {
-        Level.Ok => "✓",
+        Level.Ok => "✓", // font-ok: Vintage Doctor's mark; it draws it itself
         Level.Info => "•",
-        Level.Warning => "⚠",
-        _ => "✖"
+        Level.Warning => "⚠", // font-ok: Vintage Doctor's mark; it draws it itself
+        _ => "✖" // font-ok: Vintage Doctor's mark; it draws it itself
+    };
+
+    /// <summary>The mark in text the game draws itself (chat, the console): the same words Vintage Doctor uses there.</summary>
+    public static string TextMark(Level level) => level switch
+    {
+        Level.Ok => "[ok]",
+        Level.Info => "•",
+        Level.Warning => "[!]",
+        _ => "[x]"
     };
 
     public static string LevelName(Level level) => level switch
@@ -103,9 +116,9 @@ public class Finding
         var sb = new StringBuilder();
         foreach (Finding f in findings)
         {
-            sb.Append(Mark(f.Level)).Append(' ').AppendLine(f.Title);
+            sb.Append(TextMark(f.Level)).Append(' ').AppendLine(f.Title);
             foreach (string d in f.Details) sb.Append("    ").AppendLine(d);
-            if (!string.IsNullOrEmpty(f.Advice)) sb.Append("    → ").AppendLine(f.Advice);
+            if (!string.IsNullOrEmpty(f.Advice)) sb.Append("    -> ").AppendLine(f.Advice);
             if (f.Fix != null)
             {
                 string command = "/embalmedeats fix " + DoctorFixes.Name(f.Fix) + (string.IsNullOrEmpty(f.FixArgument) ? "" : " " + f.FixArgument);
@@ -134,7 +147,7 @@ public class PageLines
     {
         Lines.Add((Finding.Mark(f.Level) + " " + f.Title, 5, 0));
         foreach (string d in f.Details) Note(d, 1);
-        if (!string.IsNullOrEmpty(f.Advice)) Text("→ " + f.Advice, 1);
+        if (!string.IsNullOrEmpty(f.Advice)) Text("→ " + f.Advice, 1); // font-ok: Vintage Doctor's advice mark; it draws it itself
         var buttons = new List<string>();
         if (f.Fix != null) buttons.Add(FixToken(f.Fix, f.FixArgument ?? "", f.FixLabel ?? f.Fix));
         if (f.Link != null) buttons.Add(OpenToken(f.Link, f.LinkArgument ?? "", f.LinkLabel ?? f.Link));

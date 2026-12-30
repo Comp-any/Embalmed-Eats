@@ -91,7 +91,7 @@ public static class SelfTestDoctor
 
             Preservation.Config.AlwaysPreservable = new[] { "game:nosuchfood-*", "nosuchmod:thing", "game:redmeat-*" };
             (result, failed) = DoctorFixes.Run(sapi, DoctorFixes.DropUnmatched, "", "en");
-            if (failed || !Preservation.Config.AlwaysPreservable.SequenceEqual(new[] { "nosuchmod:thing", "game:redmeat-*" })) return "drop-unmatched: " + result + " → " + string.Join(", ", Preservation.Config.AlwaysPreservable);
+            if (failed || !Preservation.Config.AlwaysPreservable.SequenceEqual(new[] { "nosuchmod:thing", "game:redmeat-*" })) return "drop-unmatched: " + result + " -> " + string.Join(", ", Preservation.Config.AlwaysPreservable);
 
             Preservation.Config.EnableWaxDipping = false;
             (result, failed) = DoctorFixes.Run(sapi, DoctorFixes.MethodsOn, "", "en");
@@ -270,7 +270,9 @@ public static class SelfTestDoctor
         check("/embalmedeats check", () =>
         {
             string text = Finding.PlainText(ModChecks.Server(sapi, "en", null), "en");
-            if (!text.Contains("✓")) return "nothing passed: " + text;
+            if (!text.Contains("[ok] ")) return "nothing passed: " + text;
+            // Chat and the console are drawn by the game, whose font may have no ticks, arrows or warning signs
+            if (text.IndexOfAny(new[] { '\u2713', '\u26A0', '\u2716', '\u2192' }) >= 0) return "a mark the game can't draw everywhere: " + text;
             return text.Contains("embalmedeats:doctor-") ? "a text is missing: " + text : null;
         });
     }

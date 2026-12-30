@@ -132,11 +132,11 @@ public static class FoodCards
         }
         else if (verdict.Reason == FoodReason.NeverList)
         {
-            page.Text("→ " + T(lang, "about-no-never-advice", verdict.Pattern ?? ""));
+            page.Text("→ " + T(lang, "about-no-never-advice", verdict.Pattern ?? "")); // font-ok: Vintage Doctor's advice mark; it draws it itself
         }
         else if (verdict.Reason != FoodReason.OwnItem && verdict.Reason != FoodReason.Missing)
         {
-            page.Text("→ " + T(lang, "about-no-always-advice"));
+            page.Text("→ " + T(lang, "about-no-always-advice")); // font-ok: Vintage Doctor's advice mark; it draws it itself
         }
     }
 }

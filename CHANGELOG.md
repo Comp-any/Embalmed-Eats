@@ -2,6 +2,11 @@
 
 Each version's section becomes its GitHub release notes, and from there its changelog on the Mod DB.
 
+## 1.2.4
+
+- `/embalmedeats check` and `/embalmedeats fix` no longer write ticks, warning signs or arrows in chat. Many computers' fonts don't have them, and the game shows each as an empty box. The check now marks lines with [ok], [!] and [x], the same as Vintage Doctor does in chat.
+- Vintage Doctor's methods card says "Raw cheese (salted) + Beeswax already make Raw cheese (waxed)" instead of using an arrow.
+
 ## 1.2.3
 
 - **For Vintage Story 1.22.8.** Nothing in the mod has changed since 1.2.2: this version is there so the Mod DB can list it for 1.22.8. It still works on 1.22.0 and later.

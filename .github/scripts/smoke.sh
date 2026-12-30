@@ -119,7 +119,7 @@ cat "$summary"
 [ "$started" = yes ] || { echo "Server did not start"; exit 1; }
 grep -qE "SELFTEST PASS" "$summary" || { echo "Self test did not pass"; exit 1; }
 [ "$(grep -c "Embalmed Eats commands:" "$LOG")" -ge 1 ] || { echo "/embalmedeats help printed nothing"; exit 1; }
-grep -q "✓" "ci/check$suffix.txt" || { echo "/embalmedeats check printed no passed check"; exit 1; }
+grep -qF "[ok] " "ci/check$suffix.txt" || { echo "/embalmedeats check printed no passed check"; exit 1; }
 if grep -hE "Exception" "ci/server-logs$suffix"/* "$LOG" 2>/dev/null | grep -qi "embalmed"; then
   echo "Exception mentioning the mod"; exit 1
 fi
