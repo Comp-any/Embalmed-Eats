@@ -1,0 +1,378 @@
+30.12.2026 16:02:10 [Server Notification] Server logger started.
+30.12.2026 16:02:10 [Server Notification] Game Version: v1.22.7 (Stable)
+30.12.2026 16:02:10 [Server Notification] C# Framework: .net 10.0.16
+30.12.2026 16:02:10 [Server Notification] Zstd Version: 1.5.7
+30.12.2026 16:02:10 [Server Notification] Operating System: Linux (Ubuntu 26.04.1 LTS) [Kernel 7.0.0.1024]
+30.12.2026 16:02:10 [Server Notification] CPU Cores: 4
+30.12.2026 16:02:10 [Server Notification] CPU: AMD EPYC 9V45 96-Core Processor
+30.12.2026 16:02:10 [Server Notification] Available RAM: 15983 MB
+30.12.2026 16:02:10 [Server Event] Launching server...
+30.12.2026 16:02:10 [Server Event] Server v1.22.7, network v1.22.6, api v1.22.0
+30.12.2026 16:02:10 [Server Notification] Entering runphase Initialization
+30.12.2026 16:02:10 [Server Event] Loading configuration...
+30.12.2026 16:02:10 [Server Notification] Entering runphase Configuration
+30.12.2026 16:02:10 [Server Notification] serverconfig.json not found, creating new one
+30.12.2026 16:02:11 [Server Notification] Loading savegame
+30.12.2026 16:02:11 [Server Notification] Create new save game data. Playstyle: surviveandbuild
+30.12.2026 16:02:11 [Server Notification] Savegame ~/work/Embalmed-Eats/Embalmed-Eats/vsdata/Saves/default.vcdbs loaded
+30.12.2026 16:02:11 [Server Notification] World size = 1024000 256 1024000
+30.12.2026 16:02:11 [Server Notification] Start discovering assets
+30.12.2026 16:02:11 [Server Notification] Found 2 base assets in category blocktypes
+30.12.2026 16:02:11 [Server Notification] Found 0 base assets in category itemtypes
+30.12.2026 16:02:11 [Server Notification] Found 35 base assets in category lang
+30.12.2026 16:02:11 [Server Notification] Found 0 base assets in category patches
+30.12.2026 16:02:11 [Server Notification] Found 24 base assets in category config
+30.12.2026 16:02:11 [Server Notification] Found 0 base assets in category worldproperties
+30.12.2026 16:02:11 [Server Notification] Found 1 base assets in category sounds
+30.12.2026 16:02:11 [Server Notification] Found 230 base assets in category shapes
+30.12.2026 16:02:11 [Server Notification] Found 21 base assets in category textures
+30.12.2026 16:02:11 [Server Notification] Found 0 base assets in category recipes
+30.12.2026 16:02:11 [Server Notification] Found 0 base assets in category worldgen
+30.12.2026 16:02:11 [Server Notification] Found 3 base assets in category entities
+30.12.2026 16:02:11 [Server Notification] Found 316 base assets in total
+30.12.2026 16:02:11 [Server Event] Building assets...
+30.12.2026 16:02:11 [Server Notification] Entering runphase LoadAssets
+30.12.2026 16:02:11 [Server Notification] Will search the following paths for mods:
+30.12.2026 16:02:11 [Server Notification]     ~/work/Embalmed-Eats/Embalmed-Eats/vs/Mods
+30.12.2026 16:02:11 [Server Notification]     ~/work/Embalmed-Eats/Embalmed-Eats/vsdata/Mods
+30.12.2026 16:02:11 [Server Notification] Found 4 mods (0 disabled)
+30.12.2026 16:02:11 [Server Notification] Mods, sorted by dependency: game, creative, survival, embalmedeats
+30.12.2026 16:02:11 [Server Notification] Instantiated 151 mod systems from 4 enabled mods
+30.12.2026 16:02:11 [Server Notification] External Origins in load order: modorigin@~/work/Embalmed-Eats/Embalmed-Eats/vs/assets/creative/, modorigin@~/work/Embalmed-Eats/Embalmed-Eats/vs/assets/survival/, mod@EmbalmedEats_v1.2.4.zip
+30.12.2026 16:02:11 [Server Notification] Found 541 external assets in category blocktypes
+30.12.2026 16:02:11 [Server Notification] Found 317 external assets in category itemtypes
+30.12.2026 16:02:11 [Server Notification] Found 1 external assets in category lang
+30.12.2026 16:02:11 [Server Notification] Found 11 external assets in category patches
+30.12.2026 16:02:11 [Server Notification] Found 130 external assets in category config
+30.12.2026 16:02:11 [Server Notification] Found 25 external assets in category worldproperties
+30.12.2026 16:02:11 [Server Notification] Found 1 external assets in category sounds
+30.12.2026 16:02:11 [Server Notification] Found 6123 external assets in category shapes
+30.12.2026 16:02:11 [Server Notification] Found 28 external assets in category textures
+30.12.2026 16:02:11 [Server Notification] Found 421 external assets in category recipes
+30.12.2026 16:02:11 [Server Notification] Found 1455 external assets in category worldgen
+30.12.2026 16:02:11 [Server Notification] Found 74 external assets in category entities
+30.12.2026 16:02:11 [Server Notification] Found 0 external assets in category compatibility
+30.12.2026 16:02:11 [Server Notification] Reloaded lang file with mod assets
+30.12.2026 16:02:12 [Server Notification] [Embalmed Eats] Applied 48 patches (11 transition, 4 nutrition, 3 eating, 9 crafting, 2 barrel, 3 display). 0 problems.
+30.12.2026 16:02:12 [Server Notification] Compatibility lib: 0 assets added, 0 assets replaced.
+30.12.2026 16:02:12 [Server Notification] JsonPatch Loader: 18 patches total, successfully applied 18 patches, unmet conditions on 23 patches, no errors
+30.12.2026 16:02:14 [Server Notification] Loaded 4470 unique items
+30.12.2026 16:02:17 [Server Notification] Loaded 14089 unique blocks
+30.12.2026 16:02:17 [Server Notification] Loaded 820 unique entitiess
+30.12.2026 16:02:17 [Server Notification] BlockLoader: Entities, Blocks and Items loaded
+30.12.2026 16:02:17 [Server Event] Remapping blocks and items...
+30.12.2026 16:02:17 [Server Debug] Block IDs not found in savegame.
+30.12.2026 16:02:17 [Server Debug] Found 0 missing blocks
+30.12.2026 16:02:17 [Server Debug] Added 14091 new blocks to the mapping
+30.12.2026 16:02:17 [Server Debug] Block IDs have been written to savegame. Saved max BlockID was 14090
+30.12.2026 16:02:17 [Server Debug] ItemID Remapper: Begin
+30.12.2026 16:02:17 [Server Debug] Item IDs not found in savegame.
+30.12.2026 16:02:17 [Server Debug] Found 0 Item requiring remapping
+30.12.2026 16:02:17 [Server Debug] Found 0 missing Items
+30.12.2026 16:02:17 [Server Debug] Added 4470 new Items to the mapping
+30.12.2026 16:02:17 [Server Debug] Item IDs have been written to savegame
+30.12.2026 16:02:17 [Server Event] 15 cooking recipes loaded
+30.12.2026 16:02:17 [Server Event] 9 metal alloys loaded
+30.12.2026 16:02:18 [Server Event] 1153 grid recipes loaded from 269 files
+30.12.2026 16:02:18 [Server Event] 44 smithing recipes loaded from 43 files
+30.12.2026 16:02:18 [Server Event] 31 clay forming recipes loaded from 31 files
+30.12.2026 16:02:18 [Server Event] 12 knapping recipes loaded from 12 files
+30.12.2026 16:02:18 [Server Event] 91 barrel recipe recipes loaded from 42 files
+30.12.2026 16:02:18 [Server Notification] Tags registry was locked.
+30.12.2026 16:02:18 [Server Notification] Entering runphase AssetsFinalize
+30.12.2026 16:02:19 [Server Notification] [Embalmed Eats] No wax recipe for game:rawcheese-salted: game:rawcheese-salted + game:beeswax already make game:rawcheese-waxed (game:recipes/grid/waxedcheese.json).
+30.12.2026 16:02:19 [Server Notification] [Embalmed Eats] Generated 1333 wax/resin crafting recipes for 667 preservable foods (1 left out: another of the 4114 recipes of two things in the game already takes the same two).
+30.12.2026 16:02:19 [Server Notification] [Embalmed Eats] Ground storage added to 57 preservable items that didn't have it (Server).
+30.12.2026 16:02:19 [Server Notification] [Embalmed Eats] Creative tabs: 518 foods added (Server).
+30.12.2026 16:02:19 [Server Event] Server assets loaded, parsed, registered and finalized
+30.12.2026 16:02:19 [Server Event] Initialising systems...
+30.12.2026 16:02:19 [Server Notification] Entering runphase LoadGamePre
+30.12.2026 16:02:19 [Server Notification] Reloaded 19 weather patterns, 5 wind patterns and 5 weather events
+30.12.2026 16:02:19 [Server Notification] Started 126 systems on Server:
+30.12.2026 16:02:19 [Server Notification]     Mod 'VSEssentials.dll' (game):
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.ServerMods.Core
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.ServerMods.GenTerra
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.ServerMods.GenSnowLayer
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.GameContent.EntityPartitioning
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.GameContent.ErrorReporter
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.ServerMods.GenTerraPostProcess
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.ServerMods.ModCompatiblityUtil
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.ServerMods.NoObf.ModJsonPatchLoader
+30.12.2026 16:02:19 [Server Notification]         FluffyClouds.FluffyCloudsModSystem
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.Systems.ModSystemTfEditFromAttributes
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.Essentials.PathfindSystem
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.Essentials.PathFindDebug
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.Essentials.PathfindingAsync
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.ServerMods.JsonExport
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.ServerMods.ModBasicBlocksLoader
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.ServerMods.GenMaps
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.ServerMods.GenRockStrataNew
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.ServerMods.GenHotSprings
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.ServerMods.GenCreatures
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.ServerMods.ModSystemWorldGenStructures
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.GameContent.ModSystemItemRendererOptimizer
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.GameContent.AiRuntimeConfig
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.GameContent.ModSystemSyncHarvestableDropsToClient
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.GameContent.ModSystemEmotes
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.GameContent.LeafBlockDecay
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.GameContent.POIRegistry
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.GameContent.RoomRegistry
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.GameContent.WeatherSystemCommands
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.GameContent.WeatherSystemServer
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.GameContent.SystemRemotePlayerTracking
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.GameContent.WorldMapManager
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.ServerMods.GenDeposits
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.ServerMods.NoObf.ModRegistryObjectTypeLoader
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.ServerMods.LoadColorMaps
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.ServerMods.GenCaves
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.ServerMods.GenStructures
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.ServerMods.WgenCommands
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.ServerMods.GenBlockLayers
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.ServerMods.GenPonds
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.GameContent.ClothManager
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.ServerMods.GenStructuresPosPass
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.ServerMods.GenVegetationAndPatches
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.ServerMods.GenRivulets
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.ServerMods.GenLightSurvival
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.GameContent.CollectibleBuffDebug
+30.12.2026 16:02:19 [Server Notification]     Mod 'VSSurvivalMod.dll' (survival):
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.GameContent.ModSystemControlPoints
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.GameContent.SurvivalCoreSystem
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.Systems.StoryLockableDoor
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.Client.NoObf.StoryGenFailedSystem
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.ServerMods.UpgradeTasks
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.ServerMods.ChiselBlockBulkSetMaterial
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.ServerMods.ModSystemDetailModeSync
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.ServerMods.NpcControl
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.ServerMods.ModSystemTiledDungeons
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.GameContent.ModSystemExplosionAffectedStability
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.GameContent.MyceliumSystem
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.GameContent.ModsystemButterflySpawnCondsExtra
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.GameContent.ModSystemFishInstaFlee
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.GameContent.ModSystemCatchCreature
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.GameContent.FishingSupportModSystem
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.GameContent.ModSystemGliding
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.GameContent.ModSystemSnowShoveling
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.GameContent.ModSystemSubTongsDurability
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.GameContent.ModSystemSwoopDev
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.GameContent.Timeswitch
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.GameContent.ClutterBookshelfUtil
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.GameContent.ScreenshakeToClientModSystem
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.GameContent.ModSystemResoArchiveCommands
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.GameContent.StoryStructuresSpawnConditions
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.GameContent.ModSystemNPCHairStyling
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.GameContent.ModSystemSkinnableAdditions
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.GameContent.ModSystemVillagerDebug
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.GameContent.ModSystemAuction
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.GameContent.ModSystemBlockReinforcement
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.GameContent.Core
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.GameContent.ModSystemBoatingSoundAndRatlineStamina
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.GameContent.CharacterSystem
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.GameContent.CustomSpawnConditions
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.GameContent.VariablesModSystem
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.GameContent.ModsystemElevator
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.GameContent.ActivityModSystem
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.GameContent.ActivityEditorSystem
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.GameContent.ModSystemFarming
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.GameContent.ModSystemCommandHandbook
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.GameContent.ModSystemTutorial
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.GameContent.HeldItemMouseInputHandler
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.GameContent.ModSystemCorpseReturnTeleporter
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.GameContent.ModSystemNightVision
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.GameContent.TobiasTeleporter
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.GameContent.ModJournal
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.GameContent.LiquidItemStackRenderer
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.GameContent.ModSystemStructureLocator
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.GameContent.ModLootRandomizer
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.GameContent.ModSystemEntityOwnership
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.GameContent.ModSystemRifts
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.GameContent.ModSystemRiftWeather
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.GameContent.ModSleeping
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.GameContent.ModSystemSupportBeamPlacer
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.GameContent.TeleporterManager
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.GameContent.ModTemperature
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.GameContent.SystemTemporalStability
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.GameContent.TemporalStabilityEffects
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.GameContent.ModSystemClimateSpecificTraderTypes
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.GameContent.ModSystemWearableStats
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.GameContent.ModSystemEditableBook
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.GameContent.Mechanics.ModSystemWindTurbulence
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.GameContent.Mechanics.MechanicalPowerMod
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.ServerMods.GenDungeons
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.GameContent.GenStoryStructures
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.ServerMods.WgenCommandsExt
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.ServerMods.GenDevastationLayer
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.GameContent.RecipeRegistrySystem
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.ServerMods.RecipeLoader
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.GameContent.ModSystemFishDepletion
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.GameContent.ModSystemWormGrunting
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.GameContent.ModSystemFireFromLightning
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.GameContent.ModSystemOreMap
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.GameContent.ModSystemSnowballs
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.GameContent.HumanoidOutfits
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.GameContent.ModSystemDevastationEffects
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.GameContent.DisableRecipeRegisteringSystem
+30.12.2026 16:02:19 [Server Notification]     Mod 'VSCreativeMod.dll' (creative):
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.ServerMods.Core
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.ServerMods.WorldEdit.WorldEdit
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.ServerMods.GenBlockLayersFlat
+30.12.2026 16:02:19 [Server Notification]         Vintagestory.ServerMods.GenLightCreative
+30.12.2026 16:02:19 [Server Notification]     Mod 'EmbalmedEats_v1.2.4.zip' (embalmedeats):
+30.12.2026 16:02:19 [Server Notification]         EmbalmedEats.EmbalmedEatsModSystem
+30.12.2026 16:02:19 [Server Event] 26 traits loaded from 1 files
+30.12.2026 16:02:19 [Server Event] 6 classes loaded from 1 files
+30.12.2026 16:02:20 [Server Debug] Loading leaf block decay system
+30.12.2026 16:02:20 [Server Debug] Finished loading leaf block decay system
+30.12.2026 16:02:21 [Server Debug] Block simulation loaded blocks
+30.12.2026 16:02:21 [Server Debug] Block simulation loaded items
+30.12.2026 16:02:21 [Server Notification] Server map set
+30.12.2026 16:02:21 [Server Debug] Unique crafting ingredients count: 2426
+30.12.2026 16:02:21 [Server Notification] Entering runphase GameReady
+30.12.2026 16:02:21 [Server Notification] Entering runphase WorldReady
+30.12.2026 16:02:21 [Server Event] Starting world generators...
+30.12.2026 16:02:21 [Server Debug] Dungeon TileGenerator-big66-blastfurnace-main Setting RequireClosed to m-ene,c-ul-smy,m-smy,c-ur-smy,inc-dl-smy,s-ud-smy,s-lr-smy,s-lr-ste,c-ul-ste,s-ud-wop,s-lr-wop,inc-dr-ste,c-ul-wop,s-ud-ste,c-ul-gec,c-dl-smy,inc-dr-smy,inc-ur-ste,m-wop,inc-dl-wop,m-ste,66gm,,epstr-ud-ene,66gc-lp-lw,epstd-lr-ene,66gs-lp-rw,66gc-rp-lw,66gs-rp-rw,66gs-lp-lw,66gc-rp-rw,66gs-rp-lw,66gc-lp-rw,lpstd-lr-ene,lpctd-ul-ene,lpctr-ul-ene,lpstr-ud-ene,rpstr-ud-ene,rpctd-ul-ene,rpstd-lr-ene,rpctr-ul-ene
+30.12.2026 16:02:22 [Server Debug] Dungeon TileGenerator-big66-blastfurnace-main Setting RequireClosed to m-ene,c-ul-smy,m-smy,c-ur-smy,s-ud-smy,s-lr-smy,s-lr-ste,s-ud-wop,inc-dl-smy,c-ul-wop,s-ud-ste,c-ul-ste,s-lr-wop,c-ul-gec,inc-dr-smy,m-wop,inc-dl-wop,m-ste,66gm,,epstr-ud-ene,66gc-lp-lw,epstd-lr-ene,66gc-rp-lw,66gs-lp-lw,66gc-rp-rw,66gs-rp-lw,lpstd-lr-ene,lpctd-ul-ene,lpctr-ul-ene,lpstr-ud-ene,rpstr-ud-ene,rpctd-ul-ene,rpstd-lr-ene,rpctr-ul-ene
+30.12.2026 16:02:24 [Server Notification] Reloaded 35 tree generators
+30.12.2026 16:02:24 [Server Event] Loading 7x7x8 spawn chunks...
+30.12.2026 16:02:24 [Server Event] 0% (49 in queue)
+30.12.2026 16:02:25 [Server Notification] Dungeon with 88 schematics generated
+30.12.2026 16:02:25 [Server Debug] Dungeon refinerynew @: /tp =512898 83 =512933
+30.12.2026 16:02:26 [Server Event] 0% (49 in queue)
+30.12.2026 16:02:28 [Server Event] 0% (113 in queue)
+30.12.2026 16:02:29 [Server Event] 0% (165 in queue)
+30.12.2026 16:02:30 [Server Event] Begin game ticking...
+30.12.2026 16:02:30 [Server Notification] Entering runphase RunGame
+30.12.2026 16:02:30 [Server Notification] Starting server threads
+30.12.2026 16:02:30 [Server Event] Dedicated Server now running on Port 42420 and all ips!
+30.12.2026 16:02:30 [Server Notification] Please be aware that as of 1.20, servers default configurations have changed - servers no longer register themselves to the public servers list and are invite-only (whitelisted) out of the box. If you desire so, you can enable server advertising with '/serverconfig advertise on' and disable the whitelist mode with '/serverconfig whitelistmode off'
+30.12.2026 16:02:40 [Server Warning] Server overloaded. A tick took 588ms to complete.
+30.12.2026 16:02:45 [Server Notification] Handling Console Command /embalmedeats selftest
+30.12.2026 16:02:46 [Server Notification] [Embalmed Eats] Vintage Doctor fix embalmedeats:default (ToxicityPerItem): Put ToxicityPerItem back to its default: it was 0.0, now 1.0. The old settings file was kept as /tmp/embalmedeats-selftest/2026-12-30_16-02-46/embalmedeats-4.json.
+30.12.2026 16:02:46 [Server Notification] [Embalmed Eats] SELFTEST ok: core patches applied
+30.12.2026 16:02:46 [Server Notification] [Embalmed Eats] SELFTEST ok: mod items loaded
+30.12.2026 16:02:46 [Server Notification] [Embalmed Eats] SELFTEST ok: food detection
+30.12.2026 16:02:46 [Server Notification] [Embalmed Eats] SELFTEST ok: preserving stops rotting
+30.12.2026 16:02:46 [Server Notification] [Embalmed Eats] SELFTEST ok: preserved food gives no nutrition but stays edible
+30.12.2026 16:02:46 [Server Notification] [Embalmed Eats] SELFTEST ok: names, tooltips and lang
+30.12.2026 16:02:46 [Server Notification] [Embalmed Eats] SELFTEST ok: preserved and fresh food don't stack together
+30.12.2026 16:02:46 [Server Notification] [Embalmed Eats] SELFTEST ok: wax and resin recipes generated
+30.12.2026 16:02:46 [Server Notification] [Embalmed Eats] SELFTEST ok: wax and resin recipes never take another recipe's ingredients
+30.12.2026 16:02:46 [Server Notification] [Embalmed Eats] SELFTEST ok: wax recipe makes a preserved copy of the same food
+30.12.2026 16:02:46 [Server Notification] [Embalmed Eats] SELFTEST ok: preserved food refused by recipes
+30.12.2026 16:02:46 [Server Notification] [Embalmed Eats] SELFTEST ok: formaldehyde barrel soak
+30.12.2026 16:02:46 [Server Notification] [Embalmed Eats] SELFTEST ok: salt & lime barrel cure
+30.12.2026 16:02:46 [Server Notification] [Embalmed Eats] SELFTEST ok: barrel needs enough agent
+30.12.2026 16:02:46 [Server Notification] [Embalmed Eats] SELFTEST ok: formaldehyde and curing salt are craftable
+30.12.2026 16:02:46 [Server Notification] [Embalmed Eats] SELFTEST ok: meal containers preserved through their contents
+30.12.2026 16:02:46 [Server Notification] [Embalmed Eats] SELFTEST ok: shelves accept preserved food
+30.12.2026 16:02:46 [Server Notification] [Embalmed Eats] SELFTEST ok: toxicity escalates from vomiting to lethal
+30.12.2026 16:02:46 [Server Notification] [Embalmed Eats] SELFTEST ok: help command lists every command
+30.12.2026 16:02:46 [Server Notification] [Embalmed Eats] SELFTEST ok: handbook: preserved items open the guide
+30.12.2026 16:02:46 [Server Notification] [Embalmed Eats] SELFTEST ok: ground storage for preserved food
+30.12.2026 16:02:46 [Server Notification] [Embalmed Eats] SELFTEST ok: creative tabs, one per method
+30.12.2026 16:02:46 [Server Notification] [Embalmed Eats] SELFTEST ok: creative lists: players get exactly the server's
+30.12.2026 16:02:46 [Server Notification] [Embalmed Eats] SELFTEST ok: creative lists: what another mod changes on a player's game only is put back
+30.12.2026 16:02:46 [Server Notification] [Embalmed Eats] SELFTEST ok: server-side handbook calls are safe
+30.12.2026 16:02:46 [Server Notification] [Embalmed Eats] SELFTEST ok: Vintage Doctor: check-up cards
+30.12.2026 16:02:46 [Server Notification] [Embalmed Eats] SELFTEST ok: Vintage Doctor: settings that make no sense are found
+30.12.2026 16:02:46 [Server Notification] [Embalmed Eats] SELFTEST ok: Vintage Doctor: fixes
+30.12.2026 16:02:46 [Server Notification] [Embalmed Eats] SELFTEST ok: Vintage Doctor: cards about one item
+30.12.2026 16:02:46 [Server Notification] [Embalmed Eats] SELFTEST ok: Vintage Doctor: its page
+30.12.2026 16:02:46 [Server Notification] [Embalmed Eats] SELFTEST ok: Vintage Doctor: the player's game against the server
+30.12.2026 16:02:46 [Server Notification] [Embalmed Eats] SELFTEST ok: Vintage Doctor: the creative tabs compare the same after the trip to a player's game
+30.12.2026 16:02:46 [Server Notification] [Embalmed Eats] SELFTEST ok: Vintage Doctor: words for every reason and part of the mod
+30.12.2026 16:02:46 [Server Notification] [Embalmed Eats] SELFTEST ok: Vintage Doctor: its JSON file
+30.12.2026 16:02:46 [Server Notification] [Embalmed Eats] SELFTEST ok: /embalmedeats check
+30.12.2026 16:02:46 [Server Notification] [Embalmed Eats] SELFTEST PASS (35/35)
+30.12.2026 16:02:46 [Server Notification] SELFTEST ok: core patches applied
+SELFTEST ok: mod items loaded
+SELFTEST ok: food detection
+SELFTEST ok: preserving stops rotting
+SELFTEST ok: preserved food gives no nutrition but stays edible
+SELFTEST ok: names, tooltips and lang
+SELFTEST ok: preserved and fresh food don't stack together
+SELFTEST ok: wax and resin recipes generated
+SELFTEST ok: wax and resin recipes never take another recipe's ingredients
+SELFTEST ok: wax recipe makes a preserved copy of the same food
+SELFTEST ok: preserved food refused by recipes
+SELFTEST ok: formaldehyde barrel soak
+SELFTEST ok: salt & lime barrel cure
+SELFTEST ok: barrel needs enough agent
+SELFTEST ok: formaldehyde and curing salt are craftable
+SELFTEST ok: meal containers preserved through their contents
+SELFTEST ok: shelves accept preserved food
+SELFTEST ok: toxicity escalates from vomiting to lethal
+SELFTEST ok: help command lists every command
+SELFTEST ok: handbook: preserved items open the guide
+SELFTEST ok: ground storage for preserved food
+SELFTEST ok: creative tabs, one per method
+SELFTEST ok: creative lists: players get exactly the server's
+SELFTEST ok: creative lists: what another mod changes on a player's game only is put back
+SELFTEST ok: server-side handbook calls are safe
+SELFTEST ok: Vintage Doctor: check-up cards
+SELFTEST ok: Vintage Doctor: settings that make no sense are found
+SELFTEST ok: Vintage Doctor: fixes
+SELFTEST ok: Vintage Doctor: cards about one item
+SELFTEST ok: Vintage Doctor: its page
+SELFTEST ok: Vintage Doctor: the player's game against the server
+SELFTEST ok: Vintage Doctor: the creative tabs compare the same after the trip to a player's game
+SELFTEST ok: Vintage Doctor: words for every reason and part of the mod
+SELFTEST ok: Vintage Doctor: its JSON file
+SELFTEST ok: /embalmedeats check
+SELFTEST PASS (35/35)
+30.12.2026 16:02:46 [Server Warning] Server overloaded. A tick took 651ms to complete.
+30.12.2026 16:02:53 [Server Notification] Handling Console Command /embalmedeats help
+30.12.2026 16:02:53 [Server Notification] Embalmed Eats commands:
+/embalmedeats help - Show this list
+/embalmedeats preserve [wax|resin|formaldehyde|saltcure] - Preserve the food in your hand straight away (method: wax, resin, formaldehyde or saltcure)
+/embalmedeats unpreserve - Make the preserved food in your hand normal again
+/embalmedeats toxicity [player] - Show how poisoned you (or another player) are from eating preserved food
+/embalmedeats cure [player] - Clear the poisoning
+/embalmedeats info - Show how many foods the mod found and what it patched
+/embalmedeats check - Check whether the mod is set up properly (what Vintage Doctor shows)
+/embalmedeats fix <name> [argument] - Do one of the fixes the check offers
+/embalmedeats selftest - Run the mod's built-in checks
+30.12.2026 16:02:57 [Server Notification] Handling Console Command /embalmedeats 
+30.12.2026 16:02:57 [Server Notification] Embalmed Eats commands:
+/embalmedeats help - Show this list
+/embalmedeats preserve [wax|resin|formaldehyde|saltcure] - Preserve the food in your hand straight away (method: wax, resin, formaldehyde or saltcure)
+/embalmedeats unpreserve - Make the preserved food in your hand normal again
+/embalmedeats toxicity [player] - Show how poisoned you (or another player) are from eating preserved food
+/embalmedeats cure [player] - Clear the poisoning
+/embalmedeats info - Show how many foods the mod found and what it patched
+/embalmedeats check - Check whether the mod is set up properly (what Vintage Doctor shows)
+/embalmedeats fix <name> [argument] - Do one of the fixes the check offers
+/embalmedeats selftest - Run the mod's built-in checks
+30.12.2026 16:03:01 [Server Notification] Handling Console Command /embalmedeats check
+30.12.2026 16:03:01 [Server Notification] [ok] All 48 of its changes to the game are in place
+    They are what stop preserved food rotting, feeding you and going into recipes, and what let it go on shelves, in display cases and on the ground.
+[ok] It can preserve 667 kinds of food (0 of them from other mods)
+    The game: 667
+    57 foods that normally can't go on the ground can once preserved
+[ok] All 4 switched-on preserving methods work
+    Wax dipping: 1 Beeswax per food in the crafting grid (666 recipes)
+    Wax dipping: no recipe for 1 food(s), because another recipe already makes something from the same two things (the grid can offer only one; they can still be preserved the other ways): Raw cheese (salted) + Beeswax already make Raw cheese (waxed)
+    Resin lacquer: 1 Resin per food in the crafting grid (667 recipes)
+    Formaldehyde: 0.25 L of solution per food, sealed for 48 hours
+    Salt and lime cure: 1 curing salt per food, sealed for 120 hours
+With Vintage Doctor installed, /doctor embalmedeats shows these with buttons that fix them.
+30.12.2026 16:03:05 [Server Notification] Handling Console Command /stop 
+30.12.2026 16:03:05 [Server Notification] Message to all in group 0: Console Admin commenced a server shutdown
+30.12.2026 16:03:05 [Server Event] Console Admin shuts down server.
+30.12.2026 16:03:05 [Server Notification] Server stop requested, begin shutdown sequence. Stop reason: Shutdown via server command
+30.12.2026 16:03:05 [Server Notification] Server ticking has been suspended
+30.12.2026 16:03:05 [Server Notification] Entering runphase Shutdown
+30.12.2026 16:03:05 [Server Event] Mods and systems notified, now saving everything...
+30.12.2026 16:03:05 [Server Event] Saved player world data...
+30.12.2026 16:03:05 [Server Event] Saved map regions...
+30.12.2026 16:03:05 [Server Event] Saved map chunks...
+30.12.2026 16:03:05 [Server Event] Saved loaded chunks...
+30.12.2026 16:03:05 [Server Event] Saved generating chunks...
+30.12.2026 16:03:05 [Server Event] Saved savegamedata...2
+30.12.2026 16:03:05 [Server Event] World saved! Saved 8 chunks, 1 mapchunks, 16 mapregions.
+30.12.2026 16:03:05 [Server Event] Shutting down 10 server threads... 
+30.12.2026 16:03:05 [Server Event] Killed console thread
+30.12.2026 16:03:06 [Server Event] All threads gracefully shut down
+30.12.2026 16:03:06 [Server Event] Doing last tick...
+30.12.2026 16:03:06 [Server Event] Stopped the server!
+30.12.2026 16:03:06 [Server Notification] Shut down command executed

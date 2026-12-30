@@ -1,0 +1,4 @@
+30.12.2026 16:04:32 [Server Notification] Handling Console Command /doctor log embalmedeats
+30.12.2026 16:04:32 [Server Notification] == Errors and warnings from Embalmed Eats ==
+✓ Nothing from Embalmed Eats in the log this session.
+Saved to ModData/vintagedoctor/last-report-server.txt
