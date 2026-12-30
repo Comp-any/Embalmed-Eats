@@ -15,12 +15,11 @@ namespace EmbalmedEats.Decoration;
 /// arrive from the server without it, because we add them after Vintage Creation runs there). Its tab then had 25
 /// entries on the player's game and 5 on the server.
 ///
-/// When things happen on a player's game (read from the game's code, VintagestoryLib 1.22.7):
-/// - the server's blocks and items, with their creative lists, are loaded first (ClientSystemStartup.LoadBlockTypes);
+/// The order things happen in on a player's game (1.22.7):
+/// - the server's blocks and items, with their creative lists, arrive first;
 /// - then the block textures, and the BlockTexturesLoaded event;
-/// - mods' AssetsFinalize runs only when the level finalizes (SystemModHandler.OnLevelFinalize), then the
-///   LevelFinalize event;
-/// - the creative inventory gathers its tabs the first time it is opened (InventoryPlayerCreative.UpdateFromWorld).
+/// - mods' AssetsFinalize runs only when the level is finalized, then the LevelFinalize event;
+/// - the creative inventory gathers its tabs the first time it is opened.
 ///
 /// So <see cref="CreativeTabCopySystem"/> copies the tabs of every list of each food that has one of ours in the first
 /// BlockTexturesLoaded handler (its system starts before any other mod's, so it registers first), and
@@ -34,7 +33,7 @@ public static class CreativeTabGuard
     /// <summary>Before every other mod (most use 0 to 10): the copy system's handlers are registered first.</summary>
     public const double CopyOrder = -1000;
 
-    /// <summary>After every other mod (the game's last system, DisableRecipeRegisteringSystem, uses 99999).</summary>
+    /// <summary>After every other mod (the game's own last system on the server uses 99999).</summary>
     public const double RestoreOrder = 1_000_000;
 
     /// <summary>The tabs of every list of the foods that have one of ours, as they were when copied.</summary>
