@@ -1,0 +1,11 @@
+{
+  "type": "code",
+  "modid": "embalmedeatstests",
+  "name": "Embalmed Eats Tests",
+  "version": "1.0.0",
+  "authors": ["demonic69"],
+  "description": "The self tests of Embalmed Eats. Never released.",
+  "side": "Server",
+  "requiredOnClient": false,
+  "dependencies": { "game": "", "embalmedeats": "", "testharness": "" }
+}

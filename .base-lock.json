@@ -1,0 +1,16 @@
+{
+ "base": "0.64.1",
+ "commit": "2001563",
+ "files": {
+  ".github/scripts/doctor-verdict.py": "c6e34a0067a31f3a68083109205ef15a697b15682eecb0b0fc98314de587f50f",
+  ".github/scripts/smoke.sh": "23c132b38fd631e0199fce42961d25869baaa2151db05e5ff98ff3f091a50393",
+  "tools/harness/Harness.csproj": "3a4f808cb9cad9607b0fa2fcf5d7399162d9dcf17a050fe73203a91b616fc6f3",
+  "tools/harness/modinfo.json": "cfe3af743d64707ff0bc06874b4a30c96ba571a8e98b0e09647dc3de93c6a2ab",
+  "tools/harness/src/Ctx.cs": "8ae7cfa8bd05ef840ccfd0506e02dcd8ce358c3ee6e1c43e5c8d32e7ecb23219",
+  "tools/harness/src/Lua.cs": "d9d9fd92fd51b8e9cf4c97c48bb85b42fe830e3489f1ea58df345887e33dc891",
+  "tools/harness/src/Reach.cs": "dffc1bd460753c19b27a148c9a8ff9d856934023b4a8e4c064d280109deeb891",
+  "tools/harness/src/Runner.cs": "6c88188ab2d83f6f0686a8b90c469dab8ee724f0323a9bf17e16d82511c1d8d6",
+  "tools/harness/src/Steps.cs": "a0c278368b32df2586ca8baec49d51a5df153275f8fdab9f2b0cdc17502ea78a",
+  "tools/harness/src/Story.cs": "1efb5a9de74028ff56046fb13c9e5798707eaef53d05c1693a6b358645359636"
+ }
+}

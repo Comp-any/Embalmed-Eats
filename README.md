@@ -54,7 +54,6 @@ Preserved food is kept out of food processing so it can't be turned back into ed
 | `/embalmedeats info` | controlserver privilege | Show detected foods, generated recipes and patches |
 | `/embalmedeats check` | controlserver privilege | Check whether the mod is set up properly (the same checks Vintage Doctor shows) |
 | `/embalmedeats fix <name> [argument]` | controlserver privilege | Do one of the fixes the check offers: `default <setting>`, `methods-on`, `drop-unmatched`, `cure <player uid\|all>` |
-| `/embalmedeats selftest` | controlserver privilege | Run the built-in checks |
 
 ## Vintage Doctor
 
@@ -109,4 +108,4 @@ dotnet build src/EmbalmedEats/EmbalmedEats.csproj -c Release -p:VintageStoryPath
 
 Package `modinfo.json`, `modicon.png`, `assets/` and `EmbalmedEats.dll` into a zip and drop it in your `Mods` folder.
 
-Every push runs the GitHub Actions workflow, which compiles against the real game DLLs, boots a dedicated server with the mod and runs `/embalmedeats selftest`. The ready-to-install zip is attached to each workflow run as an artifact.
+Every push runs the GitHub Actions workflow, which compiles against the real game DLLs, boots a dedicated server with the mod and runs its tests, alone and again beside Vintage Doctor. The tests are a mod of their own in `tests/`, run by `tools/harness`, and are never in the released zip. The ready-to-install zip is attached to each workflow run as an artifact.

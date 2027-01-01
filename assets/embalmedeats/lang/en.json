@@ -40,7 +40,6 @@
 	"help-toxicity": "Show how poisoned you (or another player) are from eating preserved food",
 	"help-cure": "Clear the poisoning",
 	"help-info": "Show how many foods the mod found and what it patched",
-	"help-selftest": "Run the mod's built-in checks",
 	"help-needs": "needs the {0} privilege",
 	"help-check": "Check whether the mod is set up properly (what Vintage Doctor shows)",
 	"help-fix": "Do one of the fixes the check offers",
