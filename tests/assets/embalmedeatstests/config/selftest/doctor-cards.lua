@@ -84,8 +84,9 @@ test("doctor cards: about one item", function()
   local cards = about(meat, "")
   local card = cards["embalmedeats:about"]
   -- The title without its reason: "Can be preserved, because"
-  local yes = string.match(lang("embalmedeats:doctor-about-yes"), "^%s*([^{]-)%s*{") or ""
-  check("the text for 'can be preserved' has a beginning to look for", yes ~= "", lang("embalmedeats:doctor-about-yes"))
+  local whole = class("Vintagestory.API.Config.Lang").Get("embalmedeats:doctor-about-yes", "{0}")
+  local yes = string.match(whole, "^%s*([^{]-)%s*{") or ""
+  check("the text for 'can be preserved' has a beginning to look for", yes ~= "", whole)
   check("raw meat: a card says it can be preserved", card ~= nil and yes ~= "" and string.sub(card.title, 1, #yes) == yes, card and card.title or keys(cards))
   check("raw meat: the methods are listed", card ~= nil and has(card.details, string.sub(lang("embalmedeats:method-wax"), 2)), card and card.details or keys(cards))
 
