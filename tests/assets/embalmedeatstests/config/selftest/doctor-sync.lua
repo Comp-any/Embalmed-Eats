@@ -4,7 +4,7 @@
 local function has(text, piece) return string.find(text or "", piece, 1, true) ~= nil end
 local facts = "EmbalmedEats.Doctor.ClientFacts"
 
-local function build(...) return call(class(facts), "Build", world, "1.0", true, ...) end
+local function build(put_back) return call(class(facts), "Build", world, "1.0", true, 0, put_back) end
 local function text(token) return token and call(token, "ToString") or "" end
 local function put(said, name, json) call(said, "set_Item", name, call(class("Newtonsoft.Json.Linq.JToken"), "Parse", json)) end
 
@@ -59,7 +59,7 @@ test("doctor sync: lists that were put back agree, and a card says so", function
   local put_back = class("EmbalmedEats.Decoration.CreativeTabGuard+Restored").__new()
   set(put_back, "Lists", 20)
   call(put_back, "Added.Add", "vintagecreation")
-  local mended = build(0, put_back)
+  local mended = build(put_back)
   check("what was put back is in the facts", text(get(mended, "[putBack]")) == "20", text(get(mended, "[putBack]")))
   local told = compare(build(), mended)
   local card = told.by_key["sync-putback"]
