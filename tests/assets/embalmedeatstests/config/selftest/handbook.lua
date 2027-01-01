@@ -55,7 +55,7 @@ test("handbook: the guide is there, with its text", function()
   local guide = c.Sapi.Assets.TryGet(class("AssetLocation").__new("embalmedeats", "config/handbook/embalmedeats-guide.json"))
   check("the guide's file is there", guide ~= nil)
   if guide ~= nil then
-    local its = class("JsonObject").FromJson(guide.ToText())["pageCode"].AsString()
+    local its = class("Vintagestory.API.Datastructures.JsonObject").FromJson(guide.ToText())["pageCode"].AsString()
     check("its page code is the one we open", its == class("EmbalmedEats.Patches.HandbookPatches").GuidePageCode, its)
   end
   check("its text is there", class("Lang").HasTranslation("embalmedeats:handbook-guide-text"))
