@@ -8,3 +8,5 @@ ci/
 *.user
 .vs/
 .idea/
+out-beside/
+server-commands-*.txt

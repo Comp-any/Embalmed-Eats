@@ -22,7 +22,6 @@ namespace EmbalmedEats;
 ///   info                show what the mod detected and patched
 ///   check               the sanity checks Vintage Doctor shows, as text (works without the doctor)
 ///   fix name [argument] what the checks' fix buttons do
-///   selftest            run the built-in checks (server console or admin)
 /// </summary>
 public static class Commands
 {
@@ -117,12 +116,6 @@ public static class Commands
                     var (result, failed) = DoctorFixes.Run(sapi, args[0] as string ?? "", args[1] as string ?? "", LangCode(args));
                     return failed ? TextCommandResult.Error(result) : TextCommandResult.Success(result);
                 })
-            .EndSubCommand()
-
-            .BeginSubCommand("selftest")
-                .WithDescription("Run the mod's built-in checks")
-                .RequiresPrivilege(Privilege.controlserver)
-                .HandleWith(args => TextCommandResult.Success(SelfTest.Run(sapi)))
             .EndSubCommand();
     }
 
@@ -137,7 +130,6 @@ public static class Commands
         ("/embalmedeats info", "help-info", Privilege.controlserver),
         ("/embalmedeats check", "help-check", Privilege.controlserver),
         ("/embalmedeats fix <name> [argument]", "help-fix", Privilege.controlserver),
-        ("/embalmedeats selftest", "help-selftest", Privilege.controlserver),
     };
 
     static string LangCode(TextCommandCallingArgs args) =>

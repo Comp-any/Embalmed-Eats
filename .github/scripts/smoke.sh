@@ -1,154 +1,138 @@
 #!/usr/bin/env bash
-# Boots a real Vintage Story dedicated server with the mod installed, runs the
-# mod's built-in self test from the server console, then shuts the server down.
-# Passes only if the server starts, the self test passes and no exception
-# mentions the mod.
+# Boots a real dedicated server with the mod, runs its self test from the console and shuts the server down.
 #
-#   smoke.sh          the mod on its own
-#   smoke.sh doctor   with Vintage Doctor installed too: also opens the doctor's pages from the console and checks
-#                     Embalmed Eats' cards, page and a fix are on them. The doctor zip comes from get-doctor.sh: the
-#                     newest release with the DOCTOR_TOKEN secret, else the copy in tools/vendor/vintagedoctor
-#                     (ci/doctor-version.txt says which)
+#   smoke.sh           the mod alone; results in ci/alone/
+#   smoke.sh doctor    with the newest Vintage Doctor (get-doctor.sh) and the mods in base.json's "friends" beside it;
+#                      results in ci/doctor/, with what the Doctor says about the mod
+#
+# Both rounds use the same data folder. When the first one ran, the second loads the world it left: that is the test
+# that an existing world still loads.
+# Passes only if the server starts, the self test passes, no exception names the mod, no released code is gone and, with
+# the Doctor, it finds no problem in the mod.
 set -uo pipefail
-
-mode=${1:-plain}
-suffix=""
-[ "$mode" = doctor ] && suffix="-doctor"
+ROUND=${1:-alone}
+eval "$(python3 .github/scripts/modcfg.py)" || exit 1
+ROOT=$PWD
+OUT=$ROOT/ci/$ROUND
+DATA=$ROOT/vsdata
+CMDS=$ROOT/server-commands-$ROUND.txt
+LOG=$OUT/server-stdout.log
+rm -rf "$OUT" && mkdir -p "$OUT/server-logs"
 
 zip=$(ls out/*.zip 2>/dev/null | head -1)
-if [ -z "$zip" ]; then
-  echo "SKIPPED: no mod zip" | tee "ci/smoke-summary$suffix.txt"
-  exit 0
-fi
-
-ROOT=$PWD
-DATA=$ROOT/vsdata$suffix
-CMDS=$ROOT/server-commands$suffix.txt
-LOG=$ROOT/ci/server-stdout$suffix.log
-mkdir -p "$DATA/Mods" "ci/server-logs$suffix"
+[ -n "$zip" ] || { echo "::error::no mod zip in out/"; exit 1; }
+[ -d "$DATA/Saves" ] && world="the world of the round before" || world="a new world"
+rm -rf "$DATA/Mods" "$DATA/Logs" "$DATA/selftest-codes.txt"
+mkdir -p "$DATA/Mods"
 cp "$zip" "$DATA/Mods/"
-if [ "$mode" = doctor ]; then
-  doctor_zip=$(bash .github/scripts/get-doctor.sh)
-  [ -n "$doctor_zip" ] || { echo "No Vintage Doctor zip (no DOCTOR_TOKEN and nothing in tools/vendor/vintagedoctor)"; exit 1; }
-  cp "$doctor_zip" "$DATA/Mods/"
-  mkdir -p ci/doctor
+cp out-beside/*.zip "$DATA/Mods/" 2>/dev/null   # the repository's own small mods ("beside" in base.json)
+
+if [ "$ROUND" = doctor ]; then
+  doctor=$(DOCTOR_NOTE=ci/doctor-version.txt bash .github/scripts/get-doctor.sh)
+  [ -n "$doctor" ] || { echo "::error::no Vintage Doctor to test with"; exit 1; }
+  cp "$doctor" "$DATA/Mods/"
+  : > ci/friends.txt
+  for repo in $(python3 -c "import json;print(*json.load(open('base.json')).get('friends',[]))"); do
+    bash .github/scripts/get-mod.sh "$repo" "$DATA/Mods" >> ci/friends.txt || echo "::warning::$repo could not be downloaded; tested without it"
+  done
+  cat ci/friends.txt
 fi
-: > "$CMDS"
+ls "$DATA/Mods" > "$OUT/mods.txt"
 
-cd vs
-( tail -f "$CMDS" | dotnet VintagestoryServer.dll --dataPath "$DATA" > "$LOG" 2>&1 ) &
-cd "$ROOT"
-
-wait_for() { # pattern timeout_seconds
-  local pattern=$1 t=$2 i=0
-  while [ $i -lt "$t" ]; do
-    if grep -qE "$pattern" "$LOG" "$DATA"/Logs/server-main.* 2>/dev/null; then return 0; fi
-    if ! pgrep -f "VintagestoryServer.dll --dataPath $DATA" > /dev/null; then return 2; fi
-    sleep 5; i=$((i+5))
+export BASE_SELFTEST=1   # without it "selftest world" is refused; also for parts of the mod that only a test needs, such as trying its looks on copies
+boot() {
+  : > "$CMDS"
+  (cd vs && tail -f "$CMDS" | dotnet VintagestoryServer.dll --dataPath "$DATA" > "$LOG" 2>&1) &
+  # (on a busy machine the server's process may not be there yet at the first look, which would pass for a server that is gone)
+  for _ in $(seq 1 50); do running && break; sleep 0.2; done
+}
+running() { pgrep -f VintagestoryServer.dll > /dev/null; }
+said() { grep -qE "$1" "$LOG" "$DATA"/Logs/server-main.* 2>/dev/null; }
+wait_for() { # pattern, seconds: 0 when it was written, 1 when the time is up, 2 when the server is gone
+  local until=$((SECONDS + $2))
+  while [ $SECONDS -lt $until ]; do
+    said "$1" && return 0
+    running || return 2
+    sleep 2
   done
   return 1
 }
+# One command at a time: the console takes whatever has arrived as one command, so two lines written together become one
+# that nobody knows.
+send() { echo "$1" >> "$CMDS"; sleep "${2:-4}"; }
 
-# Sends a console command and saves what the server printed for it: everything new in the console until it has
-# been quiet for 3 seconds (at most 60).
-run_cmd() { # command outfile
-  local before quiet=0 waited=0 size last
-  before=$(wc -l < "$LOG")
-  echo "$1" >> "$CMDS"
-  last=$before
-  while [ $quiet -lt 3 ] && [ $waited -lt 60 ]; do
-    sleep 1; waited=$((waited+1))
-    size=$(wc -l < "$LOG")
-    if [ "$size" -gt "$before" ] && [ "$size" -eq "$last" ]; then quiet=$((quiet+1)); else quiet=0; fi
-    last=$size
-  done
-  tail -n +$((before+1)) "$LOG" > "$2"
-}
-
+UP="Dedicated Server now running|Server now running|now running on Port"
 started=no
-if wait_for "Dedicated Server now running|Server now running|now running on Port" 1200; then
+# The server's port lies among those the machine hands out to any program that calls out (a download, for one). Keep it for the
+# server from here on, and wait for whoever has it now: a closed connection holds its port for up to a minute.
+PORT=42420
+sudo -n sysctl -qw net.ipv4.ip_local_reserved_ports=$PORT 2>/dev/null
+port_free() { [ -z "$(ss -Htan "sport = :$PORT" 2>/dev/null)" ]; }
+for _ in $(seq 1 50); do port_free && break; sleep 2; done
+port_free || { echo "port $PORT is still in use:"; ss -tanp "sport = :$PORT"; }
+boot
+wait_for "$UP" 900; up=$?
+if [ $up != 0 ] && grep -qhs "Address already in use" "$LOG" "$DATA"/Logs/*; then
+  echo "the server's port was in use by something else on the build machine: once more"
+  pkill -f VintagestoryServer.dll; pkill -f "tail -f $CMDS"
+  ss -tanp "sport = :$PORT"; sleep 65
+  rm -rf "$DATA/Logs"
+  boot
+  wait_for "$UP" 900; up=$?
+fi
+if [ $up = 0 ]; then
   started=yes
-  sleep 10
-  echo "/embalmedeats selftest" >> "$CMDS"
-  wait_for "SELFTEST (PASS|FAIL)" 180
-  sleep 3
-  echo "/embalmedeats help" >> "$CMDS"
-  sleep 4
-  echo "/embalmedeats" >> "$CMDS"
-  sleep 4
-  run_cmd "/embalmedeats check" "ci/check$suffix.txt"
-  if [ "$mode" = doctor ]; then
-    run_cmd "/doctor" ci/doctor/overview.txt
-    run_cmd "/doctor embalmedeats" ci/doctor/page.txt
-    run_cmd "/doctor embalmedeats item game:redmeat-raw" ci/doctor/page-item.txt
-    run_cmd "/doctor mod embalmedeats" ci/doctor/mod.txt
-    run_cmd "/doctor item game:redmeat-raw" ci/doctor/item-meat.txt
-    run_cmd "/doctor item game:rot" ci/doctor/item-rot.txt
-    run_cmd "/doctor fix bus:embalmedeats:cure all" ci/doctor/fix-cure.txt
-    run_cmd "/doctor api" ci/doctor/api.txt
-    run_cmd "/doctor log embalmedeats" ci/doctor/log.txt
+  if [ "$ROUND" = doctor ]; then
+    wait_for "\[vintagedoctor\] Check-up after start-up" 180 || echo "::warning::the Doctor's check-up after start-up never came"
+  else
+    sleep 5
+  fi
+  send "/$COMMAND status"
+  send "$SELFTEST" 1
+  wait_for "SELFTEST (PASS|FAIL) \(" "${SELFTEST_SECONDS:-420}" || echo "::error::the self test never finished"
+  if [ "$ROUND" = doctor ]; then
+    send "/doctor mod $MODID" 8
+    cp "$DATA/ModData/vintagedoctor/startup-checkup.txt" "$OUT/doctor-checkup.txt" 2>/dev/null
+    cp "$DATA/ModData/vintagedoctor/last-report-server.txt" "$OUT/doctor-mod-page.txt" 2>/dev/null
   fi
 fi
+send "/stop" 1
+for _ in $(seq 1 45); do running || break; sleep 2; done
+running && echo "::warning::the server did not stop by itself"
+pkill -f VintagestoryServer.dll; pkill -f "tail -f $CMDS"
 
-echo "/stop" >> "$CMDS"
-for _ in $(seq 1 30); do pgrep -f "VintagestoryServer.dll --dataPath $DATA" > /dev/null || break; sleep 4; done
-pkill -f "VintagestoryServer.dll --dataPath $DATA" 2>/dev/null
-pkill -f "tail -f $CMDS" 2>/dev/null
+cp -r "$DATA"/Logs/. "$OUT/server-logs/" 2>/dev/null
+cp "$DATA/ModConfig/$MODID.json" "$OUT/modconfig.json" 2>/dev/null
+cp "$DATA/selftest-codes.txt" ci/codes.txt 2>/dev/null
 
-cp -r "$DATA"/Logs/* "ci/server-logs$suffix/" 2>/dev/null
-[ "$mode" = doctor ] && cp -r "$DATA"/ModData/vintagedoctor ci/doctor/moddata 2>/dev/null
-
-summary="ci/smoke-summary$suffix.txt"
 {
-  echo "mode: $mode"
+  echo "round: $ROUND, on $world"
   echo "server started: $started"
   echo "--- self test ---"
-  grep -hE "SELFTEST" "$LOG" "ci/server-logs$suffix"/* 2>/dev/null | sort -u
-  echo "--- help output ---"
-  grep -hE -A11 "Embalmed Eats commands:" "$LOG" 2>/dev/null | head -40
-  echo "help shown: $(grep -c "Embalmed Eats commands:" "$LOG" 2>/dev/null) time(s) (expected 2: /embalmedeats help and /embalmedeats)"
-  echo "--- /embalmedeats check ---"
-  cat "ci/check$suffix.txt" 2>/dev/null
-  echo "--- mod lines ---"
-  grep -hiE "embalmed" "ci/server-logs$suffix"/server-main* "ci/server-logs$suffix"/server-debug* "$LOG" 2>/dev/null | head -300
-  echo "--- errors / exceptions (all) ---"
-  grep -hE "\[Error\]|\[Fatal\]|Exception" "ci/server-logs$suffix"/server-main* "$LOG" 2>/dev/null | sort -u | head -200
-} > "$summary"
-cat "$summary"
+  grep -hE "SELFTEST" "$OUT"/server-logs/server-main* 2>/dev/null | sort -u
+  echo "--- errors and exceptions (all mods) ---"
+  grep -hE "\[Error\]|\[Fatal\]|Exception" "$OUT"/server-logs/server-main* "$LOG" 2>/dev/null | sort -u | head -200
+  echo "--- the mod's lines ---"
+  grep -hiF -e "$MODID" -e "$MODNAME" "$OUT"/server-logs/server-main* 2>/dev/null | grep -v SELFTEST | head -200
+} > "$OUT/summary.txt"
+sed -n '1,/--- errors/p' "$OUT/summary.txt"
 
-[ "$started" = yes ] || { echo "Server did not start"; exit 1; }
-grep -qE "SELFTEST PASS" "$summary" || { echo "Self test did not pass"; exit 1; }
-[ "$(grep -c "Embalmed Eats commands:" "$LOG")" -ge 1 ] || { echo "/embalmedeats help printed nothing"; exit 1; }
-grep -qF "[ok] " "ci/check$suffix.txt" || { echo "/embalmedeats check printed no passed check"; exit 1; }
-if grep -hE "Exception" "ci/server-logs$suffix"/* "$LOG" 2>/dev/null | grep -qi "embalmed"; then
-  echo "Exception mentioning the mod"; exit 1
+bad=0
+fail() { echo "::error::($ROUND) $1"; echo "FAILED: $1" >> "$OUT/verdict.txt"; bad=1; }
+grep -hE "SELFTEST FAILED" "$OUT/summary.txt" | sed -E 's/^.*SELFTEST FAILED: //' | sort -u | head -10 | while read -r line; do echo "::error::($ROUND) $line"; done
+[ "$started" = yes ] || fail "the server did not start"
+grep -qE "SELFTEST PASS \(" "$OUT/summary.txt" || fail "the self test did not pass"
+grep -qE "SELFTEST FAIL" "$OUT/summary.txt" && fail "the self test has failures"
+# An exception and the lines of its trace: the mod's namespace or id in them.
+# (Counted, never "grep -q" at the end of a pipe: with pipefail that can stop the others early and miss it.)
+named=$(cat "$OUT"/server-logs/server-main* "$LOG" 2>/dev/null | grep -v SELFTEST | grep -A12 "Exception" | grep -ciF -e "$MODID" -e " $NAMESPACE.")
+[ "${named:-0}" -gt 0 ] && fail "an exception names the mod"
+if [ -f tools/check_codes.py ] && [ -s ci/codes.txt ]; then
+  python3 tools/check_codes.py ci/codes.txt > "$OUT/codes-check.txt" || { cat "$OUT/codes-check.txt"; fail "a released block or item is gone"; }
 fi
-if grep -hq "Answering Vintage Doctor" "ci/server-logs$suffix"/* "$LOG" 2>/dev/null; then
-  echo "Answering Vintage Doctor failed (see the log)"; exit 1
+if [ "$ROUND" = doctor ]; then
+  python3 .github/scripts/doctor-verdict.py "$OUT/doctor-checkup.txt" "$MODNAME" > "$OUT/doctor-section.txt" || { cat "$OUT/doctor-section.txt"; fail "Vintage Doctor finds a problem in the mod"; }
 fi
-
-if [ "$mode" = doctor ]; then
-  failed=0
-  expect() { # file text what
-    if grep -qF -- "$2" "$1"; then echo "ok: $3"; else echo "MISSING: $3 ($1 has no '$2')"; failed=1; fi
-  }
-  refuse() { # file text what
-    if grep -qF -- "$2" "$1"; then echo "FOUND: $3 ($1 has '$2')"; failed=1; else echo "ok: $3"; fi
-  }
-  {
-    expect ci/doctor/overview.txt "of its changes to the game are in place" "the check-up has Embalmed Eats' cards"
-    refuse ci/doctor/overview.txt "(Embalmed Eats, grid/" "no generated recipe has another recipe's ingredients (Vintage Doctor 1.3.0's clash check)"
-    expect ci/doctor/overview.txt "Something is wrong with preserved food" "the check-up offers our question"
-    expect ci/doctor/page.txt "What counts as food" "/doctor embalmedeats is our page"
-    expect ci/doctor/page-item.txt "Feeds you:" "/doctor embalmedeats item is the item's rules"
-    expect ci/doctor/mod.txt "Embalmed Eats: It can preserve" "the mod's page has our cards"
-    expect ci/doctor/item-meat.txt "Can be preserved" "the item page has our card (console)"
-    expect ci/doctor/item-rot.txt "Can't be preserved" "rot's item page says why not"
-    expect ci/doctor/fix-cure.txt "Cured" "a fix through /doctor fix"
-    for f in ci/doctor/*.txt; do
-      if grep -q "embalmedeats:doctor-" "$f"; then echo "MISSING TEXT in $f"; failed=1; fi
-    done
-  } | tee ci/doctor/expectations.txt
-  grep -qE "^(MISSING|FOUND)" ci/doctor/expectations.txt && { echo "Vintage Doctor didn't show what it should"; exit 1; }
-fi
-echo "SMOKE TEST PASSED ($mode)"
+[ $bad = 0 ] && echo PASSED > "$OUT/verdict.txt"
+cat "$OUT/verdict.txt"
+exit $bad

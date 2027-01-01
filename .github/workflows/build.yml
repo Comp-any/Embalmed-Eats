@@ -26,7 +26,7 @@ jobs:
           version=$(python3 -c "import json;print(json.load(open('modinfo.json'))['version'])")
           python3 .github/scripts/changelog.py "$version" > /dev/null || { echo "::error::CHANGELOG.md has no section for $version"; exit 1; }
 
-      # Every text the code asks for is in the lang file (the self-test checks the ones put together at run time)
+      # Every text the code asks for is in the lang file (the tests in tests/ check the ones put together at run time)
       - name: Check the texts
         run: python3 .github/scripts/check_lang.py
 
@@ -67,7 +67,7 @@ jobs:
         continue-on-error: true
         run: bash .github/scripts/smoke.sh
 
-      # The same with Vintage Doctor installed: its pages must show Embalmed Eats' cards, page and fixes
+      # The same with Vintage Doctor installed, in the world the first round left: tests/ also looks at its pages for Embalmed Eats' cards, page and fixes
       - name: Server test with Vintage Doctor
         id: doctor
         if: steps.build.outcome == 'success'

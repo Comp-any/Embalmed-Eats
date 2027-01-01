@@ -1,0 +1,11 @@
+{
+  "type": "code",
+  "modid": "testharness",
+  "name": "Test Harness",
+  "version": "1.0.0",
+  "authors": ["demonic69"],
+  "description": "Runs other mods' self tests on a server started for testing. Never released.",
+  "side": "Server",
+  "requiredOnClient": false,
+  "dependencies": { "game": "" }
+}
