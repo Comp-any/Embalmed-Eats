@@ -1,0 +1,37 @@
+Archive:  /home/runner/work/Embalmed-Eats/Embalmed-Eats/out/EmbalmedEats_v1.2.4.zip
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+    70618  2027-01-01 18:07   modicon.png
+      598  2027-01-01 18:07   modinfo.json
+       18  2027-01-01 18:07   moddb.json
+   128000  2027-01-01 18:07   EmbalmedEats.dll
+        0  2027-01-01 18:07   assets/
+        0  2027-01-01 18:07   assets/embalmedeats/
+        0  2027-01-01 18:07   assets/embalmedeats/itemtypes/
+     1465  2027-01-01 18:07   assets/embalmedeats/itemtypes/curingsalt.json
+     1221  2027-01-01 18:07   assets/embalmedeats/itemtypes/formaldehydeportion.json
+        0  2027-01-01 18:07   assets/embalmedeats/patches/
+      613  2027-01-01 18:07   assets/embalmedeats/patches/creativetabs.json
+        0  2027-01-01 18:07   assets/embalmedeats/lang/
+    21164  2027-01-01 18:07   assets/embalmedeats/lang/en.json
+        0  2027-01-01 18:07   assets/embalmedeats/config/
+     4459  2027-01-01 18:07   assets/embalmedeats/config/vintagedoctor.json
+        0  2027-01-01 18:07   assets/embalmedeats/config/handbook/
+      130  2027-01-01 18:07   assets/embalmedeats/config/handbook/embalmedeats-guide.json
+        0  2027-01-01 18:07   assets/embalmedeats/recipes/
+        0  2027-01-01 18:07   assets/embalmedeats/recipes/barrel/
+      270  2027-01-01 18:07   assets/embalmedeats/recipes/barrel/formaldehyde.json
+        0  2027-01-01 18:07   assets/embalmedeats/recipes/grid/
+      265  2027-01-01 18:07   assets/embalmedeats/recipes/grid/curingsalt.json
+        0  2027-01-01 18:07   assets/embalmedeats/textures/
+        0  2027-01-01 18:07   assets/embalmedeats/textures/block/
+        0  2027-01-01 18:07   assets/embalmedeats/textures/block/liquid/
+     1667  2027-01-01 18:07   assets/embalmedeats/textures/block/liquid/formaldehyde.png
+        0  2027-01-01 18:07   assets/embalmedeats/textures/block/resource/
+     1149  2027-01-01 18:07   assets/embalmedeats/textures/block/resource/curingsalt.png
+        0  2027-01-01 18:07   assets/embalmedeats/textures/item/
+        0  2027-01-01 18:07   assets/embalmedeats/textures/item/resource/
+     1149  2027-01-01 18:07   assets/embalmedeats/textures/item/resource/curingsalt.png
+    42412  2027-01-01 18:07   EmbalmedEats.pdb
+---------                     -------
+   275198                     32 files

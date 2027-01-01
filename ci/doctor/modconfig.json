@@ -1,0 +1,81 @@
+{
+  "EnableWaxDipping": true,
+  "EnableResinLacquer": true,
+  "EnableFormaldehydeBarrel": true,
+  "EnableSaltLimeCure": true,
+  "WaxItems": [
+    "game:beeswax"
+  ],
+  "LacquerItems": [
+    "game:resin"
+  ],
+  "PreservativePerFood": 1,
+  "FormaldehydeLitresPerFood": 0.25,
+  "FormaldehydeSealHours": 48.0,
+  "CuringSaltPerFood": 1,
+  "SaltCureSealHours": 120.0,
+  "AlwaysPreservable": [],
+  "NeverPreservable": [
+    "game:rot"
+  ],
+  "AllowOnShelves": true,
+  "AllowInDisplayCases": true,
+  "AllowOnGround": true,
+  "FallbackDisplayScale": 0.5,
+  "BlockPreservedFoodInRecipes": true,
+  "ToxicityPerItem": 1.0,
+  "ToxicityDecayPerGameHour": 0.125,
+  "MaxToxicity": 10.0,
+  "ToxicityStages": [
+    {
+      "Threshold": 1.0,
+      "Name": "queasy",
+      "SatietyLossPercent": 30.0,
+      "PoisonDamage": 0.0,
+      "PoisonDurationSeconds": 0.0,
+      "Nausea": 0.0,
+      "SlownessPercent": 0.0,
+      "SlownessSeconds": 0.0
+    },
+    {
+      "Threshold": 2.0,
+      "Name": "retching",
+      "SatietyLossPercent": 50.0,
+      "PoisonDamage": 2.0,
+      "PoisonDurationSeconds": 10.0,
+      "Nausea": 0.0,
+      "SlownessPercent": 0.0,
+      "SlownessSeconds": 0.0
+    },
+    {
+      "Threshold": 3.0,
+      "Name": "poisoned",
+      "SatietyLossPercent": 80.0,
+      "PoisonDamage": 6.0,
+      "PoisonDurationSeconds": 30.0,
+      "Nausea": 0.5,
+      "SlownessPercent": 0.0,
+      "SlownessSeconds": 0.0
+    },
+    {
+      "Threshold": 4.0,
+      "Name": "severe",
+      "SatietyLossPercent": 100.0,
+      "PoisonDamage": 12.0,
+      "PoisonDurationSeconds": 45.0,
+      "Nausea": 1.0,
+      "SlownessPercent": 30.0,
+      "SlownessSeconds": 60.0
+    },
+    {
+      "Threshold": 5.0,
+      "Name": "lethal",
+      "SatietyLossPercent": 100.0,
+      "PoisonDamage": 40.0,
+      "PoisonDurationSeconds": 20.0,
+      "Nausea": 1.1,
+      "SlownessPercent": 50.0,
+      "SlownessSeconds": 60.0
+    }
+  ]
+}

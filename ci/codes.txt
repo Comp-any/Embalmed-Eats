@@ -1,0 +1,2 @@
+item curingsalt
+item formaldehydeportion

@@ -1,0 +1,25 @@
+== Embalmed Eats 1.2.4 ==
+• Embalmed Eats changes the game's code in 48 place(s), none of them changed by another mod
+  BarrelRecipe.TryCraftNow: runs before it
+  BlockContainer.RequiresTransitionableTicking: runs before it
+  BlockContainer.UpdateAndGetTransitionStates: runs before it
+  BlockCookedContainer.UpdateAndGetTransitionStates: runs before it
+  BlockCookedContainerBase.HandbookPageCodeForStack: runs after it
+  BlockCookingContainer.CanSmelt: runs before it
+  ... and 42 more
+  Mods patch the game's own code where it offers no other way in. It is normal, but it is also what breaks first when the game updates, and two mods patching the same place can get in each other's way.
+✓ All 48 of its changes to the game are in place
+  They are what stop preserved food rotting, feeding you and going into recipes, and what let it go on shelves, in display cases and on the ground.
+✓ It can preserve 667 kinds of food (0 of them from other mods)
+  The game: 667
+  57 foods that normally can't go on the ground can once preserved
+  Embalmed Eats' page (/doctor embalmedeats)
+✓ All 4 switched-on preserving methods work
+  Wax dipping: 1 Beeswax per food in the crafting grid (666 recipes)
+  Wax dipping: no recipe for 1 food(s), because another recipe already makes something from the same two things (the grid can offer only one; they can still be preserved the other ways): Raw cheese (salted) + Beeswax already make Raw cheese (waxed)
+  Resin lacquer: 1 Resin per food in the crafting grid (667 recipes)
+  Formaldehyde: 0.25 L of solution per food, sealed for 48 hours
+  Salt and lime cure: 1 curing salt per food, sealed for 120 hours
+Something is wrong with preserved food (Embalmed Eats) (/doctor embalmedeats)
+Everything about Embalmed Eats (/doctor mod embalmedeats)
+

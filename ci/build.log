@@ -1,0 +1,39 @@
+  Determining projects to restore...
+  Restored /home/runner/work/Embalmed-Eats/Embalmed-Eats/src/EmbalmedEats/EmbalmedEats.csproj (in 39 ms).
+/home/runner/work/Embalmed-Eats/Embalmed-Eats/src/EmbalmedEats/Recipes/GridRecipeGenerator.cs(102,28): warning CS8604: Possible null reference argument for parameter 'source' in 'bool Enumerable.Any<CraftingRecipeIngredient?>(IEnumerable<CraftingRecipeIngredient?> source, Func<CraftingRecipeIngredient?, bool> predicate)'. [/home/runner/work/Embalmed-Eats/Embalmed-Eats/src/EmbalmedEats/EmbalmedEats.csproj]
+/home/runner/work/Embalmed-Eats/Embalmed-Eats/src/EmbalmedEats/Recipes/GridRecipeGenerator.cs(115,18): warning CS0618: 'CraftingRecipeIngredient.IsWildCard' is obsolete: 'Use MatchingType' [/home/runner/work/Embalmed-Eats/Embalmed-Eats/src/EmbalmedEats/EmbalmedEats.csproj]
+/home/runner/work/Embalmed-Eats/Embalmed-Eats/src/EmbalmedEats/Recipes/GridRecipeGenerator.cs(127,46): warning CS8604: Possible null reference argument for parameter 'source' in 'IEnumerable<CraftingRecipeIngredient?> Enumerable.Where<CraftingRecipeIngredient?>(IEnumerable<CraftingRecipeIngredient?> source, Func<CraftingRecipeIngredient?, bool> predicate)'. [/home/runner/work/Embalmed-Eats/Embalmed-Eats/src/EmbalmedEats/EmbalmedEats.csproj]
+/home/runner/work/Embalmed-Eats/Embalmed-Eats/src/EmbalmedEats/Recipes/GridRecipeGenerator.cs(127,46): warning CS8619: Nullability of reference types in value of type 'CraftingRecipeIngredient?[]' doesn't match target type 'CraftingRecipeIngredient[]'. [/home/runner/work/Embalmed-Eats/Embalmed-Eats/src/EmbalmedEats/EmbalmedEats.csproj]
+  EmbalmedEats -> /home/runner/work/Embalmed-Eats/Embalmed-Eats/build-out/EmbalmedEats.dll
+
+Build succeeded.
+
+/home/runner/work/Embalmed-Eats/Embalmed-Eats/src/EmbalmedEats/Recipes/GridRecipeGenerator.cs(102,28): warning CS8604: Possible null reference argument for parameter 'source' in 'bool Enumerable.Any<CraftingRecipeIngredient?>(IEnumerable<CraftingRecipeIngredient?> source, Func<CraftingRecipeIngredient?, bool> predicate)'. [/home/runner/work/Embalmed-Eats/Embalmed-Eats/src/EmbalmedEats/EmbalmedEats.csproj]
+/home/runner/work/Embalmed-Eats/Embalmed-Eats/src/EmbalmedEats/Recipes/GridRecipeGenerator.cs(115,18): warning CS0618: 'CraftingRecipeIngredient.IsWildCard' is obsolete: 'Use MatchingType' [/home/runner/work/Embalmed-Eats/Embalmed-Eats/src/EmbalmedEats/EmbalmedEats.csproj]
+/home/runner/work/Embalmed-Eats/Embalmed-Eats/src/EmbalmedEats/Recipes/GridRecipeGenerator.cs(127,46): warning CS8604: Possible null reference argument for parameter 'source' in 'IEnumerable<CraftingRecipeIngredient?> Enumerable.Where<CraftingRecipeIngredient?>(IEnumerable<CraftingRecipeIngredient?> source, Func<CraftingRecipeIngredient?, bool> predicate)'. [/home/runner/work/Embalmed-Eats/Embalmed-Eats/src/EmbalmedEats/EmbalmedEats.csproj]
+/home/runner/work/Embalmed-Eats/Embalmed-Eats/src/EmbalmedEats/Recipes/GridRecipeGenerator.cs(127,46): warning CS8619: Nullability of reference types in value of type 'CraftingRecipeIngredient?[]' doesn't match target type 'CraftingRecipeIngredient[]'. [/home/runner/work/Embalmed-Eats/Embalmed-Eats/src/EmbalmedEats/EmbalmedEats.csproj]
+    4 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:03.83
+  Determining projects to restore...
+  Restored /home/runner/work/Embalmed-Eats/Embalmed-Eats/tools/harness/Harness.csproj (in 496 ms).
+  Harness -> /home/runner/work/Embalmed-Eats/Embalmed-Eats/out-beside/built/tools/harness/TestHarness.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:00.34
+  Determining projects to restore...
+  Restored /home/runner/work/Embalmed-Eats/Embalmed-Eats/tests/EmbalmedEats.Tests.csproj (in 1 ms).
+/home/runner/work/Embalmed-Eats/Embalmed-Eats/tests/src/CreativeListTests.cs(99,92): warning CS8604: Possible null reference argument for parameter 'json' in 'JToken JToken.Parse(string json)'. [/home/runner/work/Embalmed-Eats/Embalmed-Eats/tests/EmbalmedEats.Tests.csproj]
+  EmbalmedEats.Tests -> /home/runner/work/Embalmed-Eats/Embalmed-Eats/out-beside/built/tests/EmbalmedEatsTests.dll
+
+Build succeeded.
+
+/home/runner/work/Embalmed-Eats/Embalmed-Eats/tests/src/CreativeListTests.cs(99,92): warning CS8604: Possible null reference argument for parameter 'json' in 'JToken JToken.Parse(string json)'. [/home/runner/work/Embalmed-Eats/Embalmed-Eats/tests/EmbalmedEats.Tests.csproj]
+    1 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:00.15

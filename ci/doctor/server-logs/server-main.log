@@ -1,0 +1,860 @@
+1.1.2027 18:08:21 [Notification] Server logger started.
+1.1.2027 18:08:21 [Notification] Game Version: v1.22.7 (Stable)
+1.1.2027 18:08:21 [Notification] C# Framework: .net 10.0.16
+1.1.2027 18:08:21 [Notification] Zstd Version: 1.5.7
+1.1.2027 18:08:21 [Notification] Operating System: Linux (Ubuntu 26.04.1 LTS) [Kernel 7.0.0.1024]
+1.1.2027 18:08:21 [Notification] CPU Cores: 4
+1.1.2027 18:08:21 [Notification] CPU: AMD EPYC 9V45 96-Core Processor
+1.1.2027 18:08:21 [Notification] Available RAM: 15983 MB
+1.1.2027 18:08:21 [Event] It begins...
+1.1.2027 18:08:21 [Event] Launching server...
+1.1.2027 18:08:21 [Event] It senses...
+1.1.2027 18:08:21 [Event] Server v1.22.7, network v1.22.6, api v1.22.0
+1.1.2027 18:08:21 [Notification] Entering runphase Initialization
+1.1.2027 18:08:21 [Event] Loading configuration...
+1.1.2027 18:08:21 [Notification] Entering runphase Configuration
+1.1.2027 18:08:21 [Notification] Loading savegame
+1.1.2027 18:08:21 [Notification] Loaded existing save game data. Playstyle: surviveandbuild, Playstyle Lang code: surviveandbuild-bands, WorldType: standard
+1.1.2027 18:08:21 [Notification] Savegame ~/work/Embalmed-Eats/Embalmed-Eats/vsdata/Saves/default.vcdbs loaded
+1.1.2027 18:08:21 [Notification] World size = 1024000 256 1024000
+1.1.2027 18:08:21 [Notification] Start discovering assets
+1.1.2027 18:08:21 [Notification] Found 2 base assets in category blocktypes
+1.1.2027 18:08:21 [Notification] Found 0 base assets in category itemtypes
+1.1.2027 18:08:21 [Notification] Found 35 base assets in category lang
+1.1.2027 18:08:21 [Notification] Found 0 base assets in category patches
+1.1.2027 18:08:21 [Notification] Found 24 base assets in category config
+1.1.2027 18:08:21 [Notification] Found 0 base assets in category worldproperties
+1.1.2027 18:08:21 [Notification] Found 1 base assets in category sounds
+1.1.2027 18:08:21 [Notification] Found 230 base assets in category shapes
+1.1.2027 18:08:21 [Notification] Found 21 base assets in category textures
+1.1.2027 18:08:21 [Notification] Found 0 base assets in category recipes
+1.1.2027 18:08:21 [Notification] Found 0 base assets in category worldgen
+1.1.2027 18:08:21 [Notification] Found 3 base assets in category entities
+1.1.2027 18:08:21 [Notification] Found 316 base assets in total
+1.1.2027 18:08:21 [Event] Building assets...
+1.1.2027 18:08:21 [Notification] Entering runphase LoadAssets
+1.1.2027 18:08:22 [Notification] Will search the following paths for mods:
+1.1.2027 18:08:22 [Notification]     ~/work/Embalmed-Eats/Embalmed-Eats/vs/Mods
+1.1.2027 18:08:22 [Notification]     ~/work/Embalmed-Eats/Embalmed-Eats/vsdata/Mods
+1.1.2027 18:08:22 [Notification] Found 7 mods (0 disabled)
+1.1.2027 18:08:22 [Notification] Mods, sorted by dependency: game, testharness, vintagedoctor, creative, survival, embalmedeats, embalmedeatstests
+1.1.2027 18:08:22 [Notification] Instantiated 154 mod systems from 7 enabled mods
+1.1.2027 18:08:22 [Notification] External Origins in load order: modorigin@~/work/Embalmed-Eats/Embalmed-Eats/vs/assets/creative/, modorigin@~/work/Embalmed-Eats/Embalmed-Eats/vs/assets/survival/, mod@vintagedoctor_1.24.1.zip, mod@EmbalmedEats_v1.2.4.zip, mod@tests.zip
+1.1.2027 18:08:22 [Notification] Found 541 external assets in category blocktypes
+1.1.2027 18:08:22 [Notification] Found 317 external assets in category itemtypes
+1.1.2027 18:08:22 [Notification] Found 2 external assets in category lang
+1.1.2027 18:08:22 [Notification] Found 11 external assets in category patches
+1.1.2027 18:08:22 [Notification] Found 142 external assets in category config
+1.1.2027 18:08:22 [Notification] Found 25 external assets in category worldproperties
+1.1.2027 18:08:22 [Notification] Found 1 external assets in category sounds
+1.1.2027 18:08:22 [Notification] Found 6123 external assets in category shapes
+1.1.2027 18:08:22 [Notification] Found 28 external assets in category textures
+1.1.2027 18:08:22 [Notification] Found 421 external assets in category recipes
+1.1.2027 18:08:22 [Notification] Found 1455 external assets in category worldgen
+1.1.2027 18:08:22 [Notification] Found 74 external assets in category entities
+1.1.2027 18:08:22 [Notification] Found 0 external assets in category compatibility
+1.1.2027 18:08:22 [Notification] Reloaded lang file with mod assets
+1.1.2027 18:08:22 [Notification] [Embalmed Eats] Applied 48 patches (11 transition, 4 nutrition, 3 eating, 9 crafting, 2 barrel, 3 display). 0 problems.
+1.1.2027 18:08:22 [Notification] Compatibility lib: 0 assets added, 0 assets replaced.
+1.1.2027 18:08:22 [Notification] JsonPatch Loader: 18 patches total, successfully applied 18 patches, unmet conditions on 23 patches, no errors
+1.1.2027 18:08:23 [Event] It remembers...
+1.1.2027 18:08:24 [Notification] Loaded 4470 unique items
+1.1.2027 18:08:24 [Event] All that came before...
+1.1.2027 18:08:28 [Notification] Loaded 14089 unique blocks
+1.1.2027 18:08:28 [Notification] Loaded 820 unique entitiess
+1.1.2027 18:08:28 [Notification] BlockLoader: Entities, Blocks and Items loaded
+1.1.2027 18:08:28 [Notification] Remapper: No applicable remappings found for this save game, all seems good for now
+1.1.2027 18:08:28 [Event] Remapping blocks and items...
+1.1.2027 18:08:29 [Event] 15 cooking recipes loaded
+1.1.2027 18:08:29 [Event] Taste and smell...
+1.1.2027 18:08:29 [Event] 9 metal alloys loaded
+1.1.2027 18:08:29 [Event] Glimmers in the soil...
+1.1.2027 18:08:29 [Event] 1153 grid recipes loaded from 269 files
+1.1.2027 18:08:29 [Event] Grand inventions...
+1.1.2027 18:08:29 [Event] 44 smithing recipes loaded from 43 files
+1.1.2027 18:08:29 [Event] Burning sparks...
+1.1.2027 18:08:30 [Event] 31 clay forming recipes loaded from 31 files
+1.1.2027 18:08:30 [Event] Molded forms...
+1.1.2027 18:08:30 [Event] 12 knapping recipes loaded from 12 files
+1.1.2027 18:08:30 [Event] Simple tools...
+1.1.2027 18:08:30 [Event] 91 barrel recipe recipes loaded from 42 files
+1.1.2027 18:08:30 [Notification] Tags registry was locked.
+1.1.2027 18:08:30 [Notification] Entering runphase AssetsFinalize
+1.1.2027 18:08:30 [Notification] [Embalmed Eats] No wax recipe for game:rawcheese-salted: game:rawcheese-salted + game:beeswax already make game:rawcheese-waxed (game:recipes/grid/waxedcheese.json).
+1.1.2027 18:08:30 [Notification] [Embalmed Eats] Generated 1333 wax/resin crafting recipes for 667 preservable foods (1 left out: another of the 4114 recipes of two things in the game already takes the same two).
+1.1.2027 18:08:30 [Notification] [Embalmed Eats] Ground storage added to 57 preservable items that didn't have it (Server).
+1.1.2027 18:08:30 [Notification] [Embalmed Eats] Creative tabs: 518 foods added (Server).
+1.1.2027 18:08:30 [Event] Server assets loaded, parsed, registered and finalized
+1.1.2027 18:08:30 [Event] Initialising systems...
+1.1.2027 18:08:30 [Notification] Entering runphase LoadGamePre
+1.1.2027 18:08:30 [Notification] Reloaded 19 weather patterns, 5 wind patterns and 5 weather events
+1.1.2027 18:08:30 [Notification] Started 129 systems on Server:
+1.1.2027 18:08:30 [Notification]     Mod 'VSEssentials.dll' (game):
+1.1.2027 18:08:30 [Notification]         Vintagestory.ServerMods.Core
+1.1.2027 18:08:30 [Notification]         Vintagestory.ServerMods.GenTerra
+1.1.2027 18:08:30 [Notification]         Vintagestory.ServerMods.GenSnowLayer
+1.1.2027 18:08:30 [Notification]         Vintagestory.GameContent.EntityPartitioning
+1.1.2027 18:08:30 [Notification]         Vintagestory.GameContent.ErrorReporter
+1.1.2027 18:08:30 [Notification]         Vintagestory.ServerMods.GenTerraPostProcess
+1.1.2027 18:08:30 [Notification]         Vintagestory.ServerMods.ModCompatiblityUtil
+1.1.2027 18:08:30 [Notification]         Vintagestory.ServerMods.NoObf.ModJsonPatchLoader
+1.1.2027 18:08:30 [Notification]         FluffyClouds.FluffyCloudsModSystem
+1.1.2027 18:08:30 [Notification]         Vintagestory.Systems.ModSystemTfEditFromAttributes
+1.1.2027 18:08:30 [Notification]         Vintagestory.Essentials.PathfindSystem
+1.1.2027 18:08:30 [Notification]         Vintagestory.Essentials.PathFindDebug
+1.1.2027 18:08:30 [Notification]         Vintagestory.Essentials.PathfindingAsync
+1.1.2027 18:08:30 [Notification]         Vintagestory.ServerMods.JsonExport
+1.1.2027 18:08:30 [Notification]         Vintagestory.ServerMods.ModBasicBlocksLoader
+1.1.2027 18:08:30 [Notification]         Vintagestory.ServerMods.GenMaps
+1.1.2027 18:08:30 [Notification]         Vintagestory.ServerMods.GenRockStrataNew
+1.1.2027 18:08:30 [Notification]         Vintagestory.ServerMods.GenHotSprings
+1.1.2027 18:08:30 [Notification]         Vintagestory.ServerMods.GenCreatures
+1.1.2027 18:08:30 [Notification]         Vintagestory.ServerMods.ModSystemWorldGenStructures
+1.1.2027 18:08:30 [Notification]         Vintagestory.GameContent.ModSystemItemRendererOptimizer
+1.1.2027 18:08:30 [Notification]         Vintagestory.GameContent.AiRuntimeConfig
+1.1.2027 18:08:30 [Notification]         Vintagestory.GameContent.ModSystemSyncHarvestableDropsToClient
+1.1.2027 18:08:30 [Notification]         Vintagestory.GameContent.ModSystemEmotes
+1.1.2027 18:08:30 [Notification]         Vintagestory.GameContent.LeafBlockDecay
+1.1.2027 18:08:30 [Notification]         Vintagestory.GameContent.POIRegistry
+1.1.2027 18:08:30 [Notification]         Vintagestory.GameContent.RoomRegistry
+1.1.2027 18:08:30 [Notification]         Vintagestory.GameContent.WeatherSystemCommands
+1.1.2027 18:08:30 [Notification]         Vintagestory.GameContent.WeatherSystemServer
+1.1.2027 18:08:30 [Notification]         Vintagestory.GameContent.SystemRemotePlayerTracking
+1.1.2027 18:08:30 [Notification]         Vintagestory.GameContent.WorldMapManager
+1.1.2027 18:08:30 [Notification]         Vintagestory.ServerMods.GenDeposits
+1.1.2027 18:08:30 [Notification]         Vintagestory.ServerMods.NoObf.ModRegistryObjectTypeLoader
+1.1.2027 18:08:30 [Notification]         Vintagestory.ServerMods.LoadColorMaps
+1.1.2027 18:08:30 [Notification]         Vintagestory.ServerMods.GenCaves
+1.1.2027 18:08:30 [Notification]         Vintagestory.ServerMods.GenStructures
+1.1.2027 18:08:30 [Notification]         Vintagestory.ServerMods.WgenCommands
+1.1.2027 18:08:30 [Notification]         Vintagestory.ServerMods.GenBlockLayers
+1.1.2027 18:08:30 [Notification]         Vintagestory.ServerMods.GenPonds
+1.1.2027 18:08:30 [Notification]         Vintagestory.GameContent.ClothManager
+1.1.2027 18:08:30 [Notification]         Vintagestory.ServerMods.GenStructuresPosPass
+1.1.2027 18:08:30 [Notification]         Vintagestory.ServerMods.GenVegetationAndPatches
+1.1.2027 18:08:30 [Notification]         Vintagestory.ServerMods.GenRivulets
+1.1.2027 18:08:30 [Notification]         Vintagestory.ServerMods.GenLightSurvival
+1.1.2027 18:08:30 [Notification]         Vintagestory.GameContent.CollectibleBuffDebug
+1.1.2027 18:08:30 [Notification]     Mod 'VSSurvivalMod.dll' (survival):
+1.1.2027 18:08:30 [Notification]         Vintagestory.GameContent.ModSystemControlPoints
+1.1.2027 18:08:30 [Notification]         Vintagestory.GameContent.SurvivalCoreSystem
+1.1.2027 18:08:30 [Notification]         Vintagestory.Systems.StoryLockableDoor
+1.1.2027 18:08:30 [Notification]         Vintagestory.Client.NoObf.StoryGenFailedSystem
+1.1.2027 18:08:30 [Notification]         Vintagestory.ServerMods.UpgradeTasks
+1.1.2027 18:08:30 [Notification]         Vintagestory.ServerMods.ChiselBlockBulkSetMaterial
+1.1.2027 18:08:30 [Notification]         Vintagestory.ServerMods.ModSystemDetailModeSync
+1.1.2027 18:08:30 [Notification]         Vintagestory.ServerMods.NpcControl
+1.1.2027 18:08:30 [Notification]         Vintagestory.ServerMods.ModSystemTiledDungeons
+1.1.2027 18:08:30 [Notification]         Vintagestory.GameContent.ModSystemExplosionAffectedStability
+1.1.2027 18:08:30 [Notification]         Vintagestory.GameContent.MyceliumSystem
+1.1.2027 18:08:30 [Notification]         Vintagestory.GameContent.ModsystemButterflySpawnCondsExtra
+1.1.2027 18:08:30 [Notification]         Vintagestory.GameContent.ModSystemFishInstaFlee
+1.1.2027 18:08:30 [Notification]         Vintagestory.GameContent.ModSystemCatchCreature
+1.1.2027 18:08:30 [Notification]         Vintagestory.GameContent.FishingSupportModSystem
+1.1.2027 18:08:30 [Notification]         Vintagestory.GameContent.ModSystemGliding
+1.1.2027 18:08:30 [Notification]         Vintagestory.GameContent.ModSystemSnowShoveling
+1.1.2027 18:08:30 [Notification]         Vintagestory.GameContent.ModSystemSubTongsDurability
+1.1.2027 18:08:30 [Notification]         Vintagestory.GameContent.ModSystemSwoopDev
+1.1.2027 18:08:30 [Notification]         Vintagestory.GameContent.Timeswitch
+1.1.2027 18:08:30 [Notification]         Vintagestory.GameContent.ClutterBookshelfUtil
+1.1.2027 18:08:30 [Notification]         Vintagestory.GameContent.ScreenshakeToClientModSystem
+1.1.2027 18:08:30 [Notification]         Vintagestory.GameContent.ModSystemResoArchiveCommands
+1.1.2027 18:08:30 [Notification]         Vintagestory.GameContent.StoryStructuresSpawnConditions
+1.1.2027 18:08:30 [Notification]         Vintagestory.GameContent.ModSystemNPCHairStyling
+1.1.2027 18:08:30 [Notification]         Vintagestory.GameContent.ModSystemSkinnableAdditions
+1.1.2027 18:08:30 [Notification]         Vintagestory.GameContent.ModSystemVillagerDebug
+1.1.2027 18:08:30 [Notification]         Vintagestory.GameContent.ModSystemAuction
+1.1.2027 18:08:30 [Notification]         Vintagestory.GameContent.ModSystemBlockReinforcement
+1.1.2027 18:08:30 [Notification]         Vintagestory.GameContent.Core
+1.1.2027 18:08:30 [Notification]         Vintagestory.GameContent.ModSystemBoatingSoundAndRatlineStamina
+1.1.2027 18:08:30 [Notification]         Vintagestory.GameContent.CharacterSystem
+1.1.2027 18:08:30 [Notification]         Vintagestory.GameContent.CustomSpawnConditions
+1.1.2027 18:08:30 [Notification]         Vintagestory.GameContent.VariablesModSystem
+1.1.2027 18:08:30 [Notification]         Vintagestory.GameContent.ModsystemElevator
+1.1.2027 18:08:30 [Notification]         Vintagestory.GameContent.ActivityModSystem
+1.1.2027 18:08:30 [Notification]         Vintagestory.GameContent.ActivityEditorSystem
+1.1.2027 18:08:30 [Notification]         Vintagestory.GameContent.ModSystemFarming
+1.1.2027 18:08:30 [Notification]         Vintagestory.GameContent.ModSystemCommandHandbook
+1.1.2027 18:08:30 [Notification]         Vintagestory.GameContent.ModSystemTutorial
+1.1.2027 18:08:30 [Notification]         Vintagestory.GameContent.HeldItemMouseInputHandler
+1.1.2027 18:08:30 [Notification]         Vintagestory.GameContent.ModSystemCorpseReturnTeleporter
+1.1.2027 18:08:30 [Notification]         Vintagestory.GameContent.ModSystemNightVision
+1.1.2027 18:08:30 [Notification]         Vintagestory.GameContent.TobiasTeleporter
+1.1.2027 18:08:30 [Notification]         Vintagestory.GameContent.ModJournal
+1.1.2027 18:08:30 [Notification]         Vintagestory.GameContent.LiquidItemStackRenderer
+1.1.2027 18:08:30 [Notification]         Vintagestory.GameContent.ModSystemStructureLocator
+1.1.2027 18:08:30 [Notification]         Vintagestory.GameContent.ModLootRandomizer
+1.1.2027 18:08:30 [Notification]         Vintagestory.GameContent.ModSystemEntityOwnership
+1.1.2027 18:08:30 [Notification]         Vintagestory.GameContent.ModSystemRifts
+1.1.2027 18:08:30 [Notification]         Vintagestory.GameContent.ModSystemRiftWeather
+1.1.2027 18:08:30 [Notification]         Vintagestory.GameContent.ModSleeping
+1.1.2027 18:08:30 [Notification]         Vintagestory.GameContent.ModSystemSupportBeamPlacer
+1.1.2027 18:08:30 [Notification]         Vintagestory.GameContent.TeleporterManager
+1.1.2027 18:08:30 [Notification]         Vintagestory.GameContent.ModTemperature
+1.1.2027 18:08:30 [Notification]         Vintagestory.GameContent.SystemTemporalStability
+1.1.2027 18:08:30 [Notification]         Vintagestory.GameContent.TemporalStabilityEffects
+1.1.2027 18:08:30 [Notification]         Vintagestory.GameContent.ModSystemClimateSpecificTraderTypes
+1.1.2027 18:08:30 [Notification]         Vintagestory.GameContent.ModSystemWearableStats
+1.1.2027 18:08:30 [Notification]         Vintagestory.GameContent.ModSystemEditableBook
+1.1.2027 18:08:30 [Notification]         Vintagestory.GameContent.Mechanics.ModSystemWindTurbulence
+1.1.2027 18:08:30 [Notification]         Vintagestory.GameContent.Mechanics.MechanicalPowerMod
+1.1.2027 18:08:30 [Notification]         Vintagestory.ServerMods.GenDungeons
+1.1.2027 18:08:30 [Notification]         Vintagestory.GameContent.GenStoryStructures
+1.1.2027 18:08:30 [Notification]         Vintagestory.ServerMods.WgenCommandsExt
+1.1.2027 18:08:30 [Notification]         Vintagestory.ServerMods.GenDevastationLayer
+1.1.2027 18:08:30 [Notification]         Vintagestory.GameContent.RecipeRegistrySystem
+1.1.2027 18:08:30 [Notification]         Vintagestory.ServerMods.RecipeLoader
+1.1.2027 18:08:30 [Notification]         Vintagestory.GameContent.ModSystemFishDepletion
+1.1.2027 18:08:30 [Notification]         Vintagestory.GameContent.ModSystemWormGrunting
+1.1.2027 18:08:30 [Notification]         Vintagestory.GameContent.ModSystemFireFromLightning
+1.1.2027 18:08:30 [Notification]         Vintagestory.GameContent.ModSystemOreMap
+1.1.2027 18:08:30 [Notification]         Vintagestory.GameContent.ModSystemSnowballs
+1.1.2027 18:08:30 [Notification]         Vintagestory.GameContent.HumanoidOutfits
+1.1.2027 18:08:30 [Notification]         Vintagestory.GameContent.ModSystemDevastationEffects
+1.1.2027 18:08:30 [Notification]         Vintagestory.GameContent.DisableRecipeRegisteringSystem
+1.1.2027 18:08:30 [Notification]     Mod 'VSCreativeMod.dll' (creative):
+1.1.2027 18:08:30 [Notification]         Vintagestory.ServerMods.Core
+1.1.2027 18:08:30 [Notification]         Vintagestory.ServerMods.WorldEdit.WorldEdit
+1.1.2027 18:08:30 [Notification]         Vintagestory.ServerMods.GenBlockLayersFlat
+1.1.2027 18:08:30 [Notification]         Vintagestory.ServerMods.GenLightCreative
+1.1.2027 18:08:30 [Notification]     Mod 'vintagedoctor_1.24.1.zip' (vintagedoctor):
+1.1.2027 18:08:30 [Notification]         VintageDoctor.VintageDoctorSystem
+1.1.2027 18:08:30 [Notification]     Mod 'tests.zip' (embalmedeatstests):
+1.1.2027 18:08:30 [Notification]         EmbalmedEats.Tests.EmbalmedEatsTests
+1.1.2027 18:08:30 [Notification]     Mod 'EmbalmedEats_v1.2.4.zip' (embalmedeats):
+1.1.2027 18:08:30 [Notification]         EmbalmedEats.EmbalmedEatsModSystem
+1.1.2027 18:08:30 [Notification]     Mod 'harness.zip' (testharness):
+1.1.2027 18:08:30 [Notification]         TestHarness.Runner
+1.1.2027 18:08:30 [Event] 26 traits loaded from 1 files
+1.1.2027 18:08:30 [Event] 6 classes loaded from 1 files
+1.1.2027 18:08:32 [Notification] Server map set
+1.1.2027 18:08:32 [Event] A world unbroken...
+1.1.2027 18:08:32 [Notification] Entering runphase GameReady
+1.1.2027 18:08:32 [Notification] Entering runphase WorldReady
+1.1.2027 18:08:32 [Event] The center unfolding...
+1.1.2027 18:08:32 [Event] Starting world generators...
+1.1.2027 18:08:35 [Notification] Reloaded 35 tree generators
+1.1.2027 18:08:35 [Event] Loading 7x7x8 spawn chunks...
+1.1.2027 18:08:35 [Event] 0% (49 in queue)
+1.1.2027 18:08:35 [Event] The carved mountains...
+1.1.2027 18:08:35 [Event] Begin game ticking...
+1.1.2027 18:08:35 [Event] ... it calls to you
+1.1.2027 18:08:35 [Notification] Entering runphase RunGame
+1.1.2027 18:08:35 [Notification] Successfully loaded 0 waypoints
+1.1.2027 18:08:35 [Notification] Starting server threads
+1.1.2027 18:08:35 [Event] Dedicated Server now running on Port 42420 and all ips!
+1.1.2027 18:08:35 [Event] Return again.
+1.1.2027 18:08:35 [Notification] Please be aware that as of 1.20, servers default configurations have changed - servers no longer register themselves to the public servers list and are invite-only (whitelisted) out of the box. If you desire so, you can enable server advertising with '/serverconfig advertise on' and disable the whitelist mode with '/serverconfig whitelistmode off'
+1.1.2027 18:08:40 [Notification] [vintagedoctor] Check-up after start-up: nothing wrong (12 ms to read the logs and folders).
+1.1.2027 18:08:41 [Notification] Handling Console Command /embalmedeats status
+1.1.2027 18:08:41 [Notification] Command /embalmedeats, unrecognised subcommand: status
+1.1.2027 18:08:45 [Notification] Handling Console Command /selftest 
+1.1.2027 18:08:45 [Notification] [Embalmed Eats] SELFTEST note: world seed 2146373270
+1.1.2027 18:08:45 [Notification] Self test started: quick checks done, 54 live set-ups finish in about 2 seconds (see the log).
+1.1.2027 18:08:45 [Warning] Server overloaded. A tick took 705ms to complete.
+1.1.2027 18:08:46 [Notification] [Embalmed Eats] Vintage Doctor fix embalmedeats:cure (all): Cured 0 player(s).
+1.1.2027 18:08:46 [Notification] [vintagedoctor] Fix 'bus:embalmedeats:cure' (all) asked for by the console: Cured 0 player(s).
+1.1.2027 18:08:48 [Notification] [Embalmed Eats] Vintage Doctor fix embalmedeats:default (ToxicityPerItem): Put ToxicityPerItem back to its default: it was 0.0, now 1.0. The old settings file was kept as /tmp/embalmedeats-selftest/2027-01-01_18-08-48/embalmedeats-3.json.
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: creative lists, changed on a player's game only: raw meat has lists to try it on
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: creative lists, changed on a player's game only: every list of the food is copied
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: creative lists, changed on a player's game only: only the food is copied
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: creative lists, changed on a player's game only: the change shows in the tabs
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: creative lists, changed on a player's game only: every list is put back
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: creative lists, changed on a player's game only: the added tab is reported
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: creative lists, changed on a player's game only: the tab taken away is reported
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: creative lists, changed on a player's game only: a list the player's game added is left alone
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: creative lists, changed on a player's game only: the tabs show the server's again
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: creative lists, changed on a player's game only: a second pass puts nothing back
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: creative lists, after the trip to a player's game: there are foods with our tabs
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: creative lists, after the trip to a player's game: the copy has stacks that aren't looked up yet
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: creative lists, after the trip to a player's game: every stack can be identified
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: creative lists, after the trip to a player's game: they compare the same
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: creative lists: a tab that differs on a player's game is named
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: creative lists, changed on a player's game only: no mod runs before the copy
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: creative lists, changed on a player's game only: no mod runs after the putting back
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: creative lists, changed on a player's game only: the copy doesn't run on the server
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: creative lists, changed on a player's game only: the copy runs on players' games
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: creative lists, changed on a player's game only: the putting back doesn't run on the server
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: barrel: food soaked in formaldehyde is preserved: there is an item game:redmeat-raw
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: barrel: food soaked in formaldehyde is preserved: there is an item embalmedeats:formaldehydeportion
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: barrel: food soaked in formaldehyde is preserved: the barrel knows food with this agent
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: barrel: food soaked in formaldehyde is preserved: it is the method formaldehyde
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: barrel: food soaked in formaldehyde is preserved: it is sealed for 48 hours
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: barrel: food soaked in formaldehyde is preserved: what the barrel shows has the food's name
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: barrel: food soaked in formaldehyde is preserved: an hour too early it isn't done
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: barrel: food soaked in formaldehyde is preserved: an hour later than needed it is done
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: barrel: food soaked in formaldehyde is preserved: the food is preserved that way
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: barrel: food soaked in formaldehyde is preserved: there are still 8 of the food
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: barrel: food soaked in formaldehyde is preserved: the right amount of the agent is left
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: barrel: food soaked in formaldehyde is preserved: food that is already preserved isn't taken again
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: barrel: food cured with salt and lime is preserved: there is an item game:redmeat-raw
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: barrel: food cured with salt and lime is preserved: there is an item embalmedeats:curingsalt
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: barrel: food cured with salt and lime is preserved: the barrel knows food with this agent
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: barrel: food cured with salt and lime is preserved: it is the method saltcure
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: barrel: food cured with salt and lime is preserved: it is sealed for 120 hours
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: barrel: food cured with salt and lime is preserved: what the barrel shows has the food's name
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: barrel: food cured with salt and lime is preserved: an hour too early it isn't done
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: barrel: food cured with salt and lime is preserved: an hour later than needed it is done
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: barrel: food cured with salt and lime is preserved: the food is preserved that way
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: barrel: food cured with salt and lime is preserved: there are still 8 of the food
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: barrel: food cured with salt and lime is preserved: the right amount of the agent is left
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: barrel: food cured with salt and lime is preserved: food that is already preserved isn't taken again
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: barrel: too little formaldehyde is refused: there is an item game:redmeat-raw
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: barrel: too little formaldehyde is refused: there is an item embalmedeats:formaldehydeportion
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: barrel: too little formaldehyde is refused: 10 portions aren't enough for 8 meat
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: barrel: formaldehyde and curing salt can be made: there is an item embalmedeats:formaldehydeportion
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: barrel: formaldehyde and curing salt can be made: there is an item embalmedeats:curingsalt
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: barrel: formaldehyde and curing salt can be made: a barrel recipe makes formaldehyde
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: barrel: formaldehyde and curing salt can be made: a grid recipe makes curing salt
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: command: help lists every command: /embalmedeats help answers
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: command: help lists every command: /embalmedeats help begins with the title
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: command: help lists every command: /embalmedeats help has all its texts
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: command: help lists every command: /embalmedeats help lists help
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: command: help lists every command: /embalmedeats help lists preserve
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: command: help lists every command: /embalmedeats help lists unpreserve
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: command: help lists every command: /embalmedeats help lists toxicity
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: command: help lists every command: /embalmedeats help lists cure
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: command: help lists every command: /embalmedeats help lists info
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: command: help lists every command: /embalmedeats help lists check
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: command: help lists every command: /embalmedeats help lists fix
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: command: help lists every command: /embalmedeats answers
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: command: help lists every command: /embalmedeats begins with the title
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: command: help lists every command: /embalmedeats has all its texts
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: command: help lists every command: /embalmedeats lists help
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: command: help lists every command: /embalmedeats lists preserve
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: command: help lists every command: /embalmedeats lists unpreserve
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: command: help lists every command: /embalmedeats lists toxicity
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: command: help lists every command: /embalmedeats lists cure
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: command: help lists every command: /embalmedeats lists info
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: command: help lists every command: /embalmedeats lists check
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: command: help lists every command: /embalmedeats lists fix
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: command: help lists every command: the help for nobody in particular begins with the title
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: command: check prints what passed: /embalmedeats check answers
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: command: check prints what passed: it prints a check that passed
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: command: check prints what passed: it has all its texts
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: command: check prints what passed: no tick in it, which the game can't draw everywhere
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: command: check prints what passed: no warning in it, which the game can't draw everywhere
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: command: check prints what passed: no cross in it, which the game can't draw everywhere
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: command: check prints what passed: no arrow in it, which the game can't draw everywhere
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor installed: its pages show what Embalmed Eats gives them: /doctor answers
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor installed: its pages show what Embalmed Eats gives them: /doctor: the check-up has Embalmed Eats' cards
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor installed: its pages show what Embalmed Eats gives them: /doctor: the check-up offers our question
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor installed: its pages show what Embalmed Eats gives them: /doctor embalmedeats answers
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor installed: its pages show what Embalmed Eats gives them: /doctor embalmedeats: it is our page
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor installed: its pages show what Embalmed Eats gives them: /doctor embalmedeats item game:redmeat-raw answers
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor installed: its pages show what Embalmed Eats gives them: /doctor embalmedeats item game:redmeat-raw: it is the item's rules
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor installed: its pages show what Embalmed Eats gives them: /doctor mod embalmedeats answers
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor installed: its pages show what Embalmed Eats gives them: /doctor mod embalmedeats: the mod's page has our cards
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor installed: its pages show what Embalmed Eats gives them: /doctor item game:redmeat-raw answers
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor installed: its pages show what Embalmed Eats gives them: /doctor item game:redmeat-raw: the item page has our card
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor installed: its pages show what Embalmed Eats gives them: /doctor item game:rot answers
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor installed: its pages show what Embalmed Eats gives them: /doctor item game:rot: rot's item page says why not
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor installed: its pages show what Embalmed Eats gives them: /doctor fix bus:embalmedeats:cure all answers
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor installed: its pages show what Embalmed Eats gives them: /doctor fix bus:embalmedeats:cure all: a fix through the doctor works
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor installed: its pages show what Embalmed Eats gives them: /doctor api answers
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor installed: its pages show what Embalmed Eats gives them: /doctor log embalmedeats answers
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor installed: its pages show what Embalmed Eats gives them: /doctor has all our texts
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor installed: its pages show what Embalmed Eats gives them: /doctor embalmedeats has all our texts
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor installed: its pages show what Embalmed Eats gives them: /doctor embalmedeats item game:redmeat-raw has all our texts
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor installed: its pages show what Embalmed Eats gives them: /doctor mod embalmedeats has all our texts
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor installed: its pages show what Embalmed Eats gives them: /doctor item game:redmeat-raw has all our texts
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor installed: its pages show what Embalmed Eats gives them: /doctor item game:rot has all our texts
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor installed: its pages show what Embalmed Eats gives them: /doctor fix bus:embalmedeats:cure all has all our texts
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor installed: its pages show what Embalmed Eats gives them: /doctor api has all our texts
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor installed: its pages show what Embalmed Eats gives them: /doctor log embalmedeats has all our texts
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor installed: its pages show what Embalmed Eats gives them: no generated recipe has another recipe's ingredients
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: creative: each way to preserve has a tab with a name: there are ways to preserve
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: creative: each way to preserve has a tab with a name: the tab embalmedeats-wax has a name
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: creative: each way to preserve has a tab with a name: the tab embalmedeats-resin has a name
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: creative: each way to preserve has a tab with a name: the tab embalmedeats-formaldehyde has a name
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: creative: each way to preserve has a tab with a name: the tab embalmedeats-saltcure has a name
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: creative: each way to preserve has a tab with a name: the game's list of tabs is there
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: creative: each way to preserve has a tab with a name: our tabs have a place in it
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: creative: food is in our tabs and still in its own: there is an item game:redmeat-raw
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: creative: food is in our tabs and still in its own: raw meat has creative lists
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: creative: food is in our tabs and still in its own: raw meat is in the tab for wax
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: creative: food is in our tabs and still in its own: raw meat is in the tab for resin
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: creative: food is in our tabs and still in its own: raw meat is in the tab for formaldehyde
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: creative: food is in our tabs and still in its own: raw meat is in the tab for saltcure
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: creative: food is in our tabs and still in its own: fresh raw meat is still in its normal tabs
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: creative: food is in our tabs and still in its own: at least 50 foods are in our tabs
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: creative: building the lists again gives the same: there is food in our tabs
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: creative: building the lists again gives the same: no food's list comes out different
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: creative: building the lists again gives the same: there is an item game:redmeat-raw
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: creative: building the lists again gives the same: lists that have our tabs don't get them twice
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: creative: the lists don't depend on the settings: there is an item game:redmeat-raw
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: creative: the lists don't depend on the settings: the other settings were in use
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: creative: the lists don't depend on the settings: raw meat has creative lists
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: creative: the lists don't depend on the settings: its lists are the same with other settings
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: creative: the server can ask for a food's handbook stacks: there is food in our tabs
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: creative: the server can ask for a food's handbook stacks: no food gives preserved copies
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: creative: the server can ask for a food's handbook stacks: there is an item game:redmeat-raw
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: creative: the server can ask for a food's handbook stacks: raw meat gives its normal stack
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: decoration: a meal bowl is preserved through what is in it: there is an item game:redmeat-raw
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: decoration: a meal bowl is preserved through what is in it: the game has a meal bowl
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: decoration: a meal bowl is preserved through what is in it: a filled bowl can be preserved
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: decoration: a meal bowl is preserved through what is in it: it counts as preserved by what is in it
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: decoration: a meal bowl is preserved through what is in it: it no longer rots
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: decoration: shelves take preserved food they refuse fresh: there is food that shelves refuse fresh
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: decoration: shelves take preserved food they refuse fresh: none of it is refused when preserved
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: decoration: all preserved food can go on the ground: the setting for it is on
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: decoration: all preserved food can go on the ground: there is food
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: decoration: all preserved food can go on the ground: no preserved food is kept off the ground
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: decoration: food the game allows on the ground stays as it was: there is an item game:redmeat-raw
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: decoration: food the game allows on the ground stays as it was: raw meat got no second setup
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: decoration: food the game allows on the ground stays as it was: fresh raw meat can go on the ground
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: decoration: food the game allows on the ground stays as it was: preserved raw meat can go on the ground
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: decoration: other food only goes on the ground preserved: some food got its place on the ground from us (cheese, butter and others)
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: decoration: other food only goes on the ground preserved: fresh game:butter-salted still can't go on the ground
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: decoration: other food only goes on the ground preserved: preserved game:butter-salted can
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: decoration: other food only goes on the ground preserved: placing it fresh is stopped
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: decoration: other food only goes on the ground preserved: placing it preserved is let through
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: decoration: other food only goes on the ground preserved: its ground storage is found
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: decoration: other food only goes on the ground preserved: four fit in a block
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: decoration: other food only goes on the ground preserved: fresh it shows no hint to place it
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: decoration: other food only goes on the ground preserved: preserved it shows one
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor cards: the check-up: there is a card changes
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor cards: the check-up: the card changes is ok
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor cards: the check-up: there is a card foods
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor cards: the check-up: the card foods is ok
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor cards: the check-up: there is a card methods
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor cards: the check-up: the card methods is ok
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor cards: the check-up: check-up: embalmedeats:changes is named after the mod
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor cards: the check-up: check-up: embalmedeats:changes has a title
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor cards: the check-up: check-up: embalmedeats:changes has a level the doctor knows
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor cards: the check-up: check-up: embalmedeats:changes has all its texts
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor cards: the check-up: check-up: embalmedeats:foods is named after the mod
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor cards: the check-up: check-up: embalmedeats:foods has a title
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor cards: the check-up: check-up: embalmedeats:foods has a level the doctor knows
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor cards: the check-up: check-up: embalmedeats:foods has all its texts
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor cards: the check-up: check-up: embalmedeats:methods is named after the mod
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor cards: the check-up: check-up: embalmedeats:methods has a title
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor cards: the check-up: check-up: embalmedeats:methods has a level the doctor knows
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor cards: the check-up: check-up: embalmedeats:methods has all its texts
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor cards: the check-up: no answer for another mod's page
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor cards: the check-up: cards on its own mod's page
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor cards: about one item: the text for 'can be preserved' has a beginning to look for
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor cards: about one item: raw meat: a card says it can be preserved
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor cards: about one item: raw meat: the methods are listed
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor cards: about one item: beeswax is in the game
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor cards: about one item: no card for beeswax, which nobody would call food
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor cards: about one item: rot is in the game
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor cards: about one item: a card says why rot can't be preserved
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor cards: about one item: a card about the preserved stack that is held
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor cards: about one item: item: embalmedeats:about is named after the mod
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor cards: about one item: item: embalmedeats:about has a title
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor cards: about one item: item: embalmedeats:about has a level the doctor knows
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor cards: about one item: item: embalmedeats:about has all its texts
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor cards: about one item: item: embalmedeats:about-held is named after the mod
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor cards: about one item: item: embalmedeats:about-held has a title
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor cards: about one item: item: embalmedeats:about-held has a level the doctor knows
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor cards: about one item: item: embalmedeats:about-held has all its texts
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor cards: about one item: the server doesn't answer for a player (their own game does)
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor page: it is offered with a question: the page is offered
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor page: it is offered with a question: the question has a text
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor page: the whole page: whole page: it has lines
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor page: the whole page: whole page: a style for each line
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor page: the whole page: whole page: an indent for each line
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor page: the whole page: whole page: it starts with a heading
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor page: the whole page: whole page: only styles the doctor knows
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor page: the whole page: whole page: it has all its texts
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor page: the whole page: whole page: it says What counts as food
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor page: the whole page: whole page: its buttons lead to fixes and pages there are
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor page: the whole page: whole page: every button is written right
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor page: an item's page: item page: it has lines
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor page: an item's page: item page: a style for each line
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor page: an item's page: item page: an indent for each line
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor page: an item's page: item page: it starts with a heading
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor page: an item's page: item page: only styles the doctor knows
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor page: an item's page: item page: it has all its texts
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor page: an item's page: item page: it says [[item:game:redmeat-raw]]
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor page: an item's page: item page: its buttons lead to fixes and pages there are
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor page: an item's page: item page: every button is written right
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor page: an item there isn't: unknown item page: it has lines
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor page: an item there isn't: unknown item page: a style for each line
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor page: an item there isn't: unknown item page: an indent for each line
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor page: an item there isn't: unknown item page: it starts with a heading
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor page: an item there isn't: unknown item page: only styles the doctor knows
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor page: an item there isn't: unknown item page: it has all its texts
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor page: an item there isn't: unknown item page: it says game:nosuchthing
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor page: an item there isn't: unknown item page: its buttons lead to fixes and pages there are
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor page: an item there isn't: unknown item page: every button is written right
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor words: every reason and part of the mod has a text: there are reasons
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor words: every reason and part of the mod has a text: a text for the reason Missing
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor words: every reason and part of the mod has a text: a text for the reason NeverList
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor words: every reason and part of the mod has a text: a text for the reason AlwaysList
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor words: every reason and part of the mod has a text: a text for the reason ModSaysYes
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor words: every reason and part of the mod has a text: a text for the reason ModSaysNo
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor words: every reason and part of the mod has a text: a text for the reason OwnItem
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor words: every reason and part of the mod has a text: a text for the reason Liquid
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor words: every reason and part of the mod has a text: a text for the reason MealContainer
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor words: every reason and part of the mod has a text: a text for the reason Nutrition
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor words: every reason and part of the mod has a text: a text for the reason MealIngredient
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor words: every reason and part of the mod has a text: a text for the reason Rots
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor words: every reason and part of the mod has a text: a text for the reason NotFood
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor words: every reason and part of the mod has a text: there are features
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor words: every reason and part of the mod has a text: a text for the feature transitions
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor words: every reason and part of the mod has a text: a text for the part transitions
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor words: every reason and part of the mod has a text: a text for the feature nutrition
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor words: every reason and part of the mod has a text: a text for the part nutrition
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor words: every reason and part of the mod has a text: a text for the feature eating
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor words: every reason and part of the mod has a text: a text for the part eating
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor words: every reason and part of the mod has a text: a text for the feature crafting
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor words: every reason and part of the mod has a text: a text for the part crafting
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor words: every reason and part of the mod has a text: a text for the feature names
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor words: every reason and part of the mod has a text: a text for the part names
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor words: every reason and part of the mod has a text: a text for the feature barrel
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor words: every reason and part of the mod has a text: a text for the part barrel
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor words: every reason and part of the mod has a text: a text for the feature display
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor words: every reason and part of the mod has a text: a text for the part display
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor words: every reason and part of the mod has a text: a text for the feature groundstorage
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor words: every reason and part of the mod has a text: a text for the part groundstorage
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor words: every reason and part of the mod has a text: a text for the feature handbook
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor words: every reason and part of the mod has a text: a text for the part handbook
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor words: every reason and part of the mod has a text: a text for the feature other
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor words: every reason and part of the mod has a text: a failure belongs to the feature it names
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor words: every reason and part of the mod has a text: a failure that names no feature belongs to 'other'
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor file: vintagedoctor.json names the settings file and its known problems: config/vintagedoctor.json is there
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor file: vintagedoctor.json names the settings file and its known problems: configFiles lists embalmedeats.json
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor file: vintagedoctor.json names the settings file and its known problems: it has known problems
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor file: vintagedoctor.json names the settings file and its known problems: known problem 0 has a match
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor file: vintagedoctor.json names the settings file and its known problems: known problem 0 has a title
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor file: vintagedoctor.json names the settings file and its known problems: known problem 1 has a match
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor file: vintagedoctor.json names the settings file and its known problems: known problem 1 has a title
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor file: vintagedoctor.json names the settings file and its known problems: known problem 2 has a match
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor file: vintagedoctor.json names the settings file and its known problems: known problem 2 has a title
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor file: vintagedoctor.json names the settings file and its known problems: known problem 3 has a match
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor file: vintagedoctor.json names the settings file and its known problems: known problem 3 has a title
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor file: vintagedoctor.json names the settings file and its known problems: known problem 4 has a match
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor file: vintagedoctor.json names the settings file and its known problems: known problem 4 has a title
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor file: vintagedoctor.json names the settings file and its known problems: known problem 5 has a match
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor file: vintagedoctor.json names the settings file and its known problems: known problem 5 has a title
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor file: vintagedoctor.json names the settings file and its known problems: known problem 6 has a match
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor file: vintagedoctor.json names the settings file and its known problems: known problem 6 has a title
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor file: vintagedoctor.json names the settings file and its known problems: known problem 7 has a match
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor file: vintagedoctor.json names the settings file and its known problems: known problem 7 has a title
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor file: vintagedoctor.json names the settings file and its known problems: known problem 8 has a match
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor file: vintagedoctor.json names the settings file and its known problems: known problem 8 has a title
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor file: vintagedoctor.json names the settings file and its known problems: known problem 9 has a match
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor file: vintagedoctor.json names the settings file and its known problems: known problem 9 has a title
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor settings: what makes no sense is found: found: cfg-ToxicityDecayPerGameHour
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor settings: what makes no sense is found: found: method-wax
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor settings: what makes no sense is found: found: cfg-lists
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor settings: what makes no sense is found: found: cfg-FallbackDisplayScale
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor settings: what makes no sense is found: found: cfg-ToxicityStages
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor settings: what makes no sense is found: found: cfg-stage-names
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor settings: what makes no sense is found: the food lists' typo is named
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor settings: what makes no sense is found: the food lists' entry of a mod that isn't installed is no typo
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor settings: what makes no sense is found: the default is offered for WaxItems
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor settings: what makes no sense is found: MaxToxicity is fine when every stage can be reached
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor settings: what makes no sense is found: every finding has all its texts
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor settings: what makes no sense is found: no error on the way
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor settings: what makes no sense is found: the settings are as they were
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor fixes: a setting goes back to its default, and the old file is kept: the fix works
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor fixes: a setting goes back to its default, and the old file is kept: the default isn't what it was set to
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor fixes: a setting goes back to its default, and the old file is kept: the setting is the default again
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor fixes: a setting goes back to its default, and the old file is kept: it says where the old file is kept
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor fixes: a setting goes back to its default, and the old file is kept: it has all its texts
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor fixes: a setting goes back to its default, and the old file is kept: no error on the way
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor fixes: a setting goes back to its default, and the old file is kept: the settings are as they were
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor fixes: mistyped entries are dropped from the food lists: the fix works
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor fixes: mistyped entries are dropped from the food lists: only the typo is gone
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor fixes: mistyped entries are dropped from the food lists: it has all its texts
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor fixes: mistyped entries are dropped from the food lists: no error on the way
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor fixes: mistyped entries are dropped from the food lists: the settings are as they were
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor fixes: the methods are switched on: the fix works
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor fixes: the methods are switched on: wax dipping is on
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor fixes: the methods are switched on: it has all its texts
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor fixes: the methods are switched on: no error on the way
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor fixes: the methods are switched on: the settings are as they were
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor fixes: curing all works, and what there isn't is refused: curing all works
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor fixes: curing all works, and what there isn't is refused: curing has all its texts
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor fixes: curing all works, and what there isn't is refused: a setting there isn't is refused
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor fixes: curing all works, and what there isn't is refused: a fix there isn't is refused
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor fixes: curing all works, and what there isn't is refused: no error on the way
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor fixes: curing all works, and what there isn't is refused: the settings are as they were
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor fixes: a fix through the doctor's event: it doesn't say it failed
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor fixes: a fix through the doctor's event: it says what it did
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor fixes: a fix through the doctor's event: the default isn't what it was set to
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor fixes: a fix through the doctor's event: the setting is the default again
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor fixes: a fix through the doctor's event: it has all its texts
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor fixes: a fix through the doctor's event: no error on the way
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor fixes: a fix through the doctor's event: the settings are as they were
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor sync: a player's game with the same facts agrees: one card, which says they agree
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor sync: a player's game with the same facts agrees: the cards have all their texts
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor sync: what differs on a player's game is told: different creative lists are found
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor sync: what differs on a player's game is told: different settings are found
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor sync: what differs on a player's game is told: different foods are found
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor sync: what differs on a player's game is told: different creative lists are a problem
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor sync: what differs on a player's game is told: settings that never arrived are told apart from different ones
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor sync: what differs on a player's game is told: the cards have all their texts
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor sync: lists that were put back agree, and a card says so: what was put back is in the facts
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor sync: lists that were put back agree, and a card says so: the lists agree
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor sync: lists that were put back agree, and a card says so: a card tells of it, for information
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor sync: lists that were put back agree, and a card says so: the card names the tab that was added
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor sync: lists that were put back agree, and a card says so: the cards have all their texts
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor sync: facts sent along with the check-up are compared: the check-up has the card of the comparison
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor sync: the creative fingerprint counts the foods with our tabs: there are foods with our tabs
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor sync: the creative fingerprint counts the foods with our tabs: the fingerprint begins with their number
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: food: the mod's changes to the game are in place: some of the transitions changes are in place
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: food: the mod's changes to the game are in place: some of the nutrition changes are in place
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: food: the mod's changes to the game are in place: some of the eating changes are in place
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: food: the mod's changes to the game are in place: some of the crafting changes are in place
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: food: the mod's changes to the game are in place: some of the names changes are in place
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: food: the mod's changes to the game are in place: some of the barrel changes are in place
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: food: the mod's changes to the game are in place: some of the display changes are in place
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: food: the mod's changes to the game are in place: some of the groundstorage changes are in place
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: food: the mod's changes to the game are in place: some of the handbook changes are in place
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: food: the items the mod needs are loaded: game:redmeat-raw is in the game
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: food: the items the mod needs are loaded: game:beeswax is in the game
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: food: the items the mod needs are loaded: embalmedeats:formaldehydeportion is in the game
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: food: the items the mod needs are loaded: embalmedeats:curingsalt is in the game
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: food: what counts as food: game:redmeat-raw is in the game
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: food: what counts as food: raw meat does
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: food: what counts as food: game:beeswax is in the game
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: food: what counts as food: game:beeswax doesn't
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: food: what counts as food: game:rot is in the game
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: food: what counts as food: game:rot doesn't
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: food: what counts as food: game:waterportion is in the game
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: food: what counts as food: game:waterportion doesn't
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: food: what counts as food: at least 20 foods are found
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: food: preserving stops rotting: game:redmeat-raw is in the game
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: food: preserving stops rotting: fresh meat rots
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: food: preserving stops rotting: fresh meat keeps its freshness with it
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: food: preserving stops rotting: nothing happens to preserved meat with time
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: food: preserving stops rotting: preserved meat doesn't rot
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: food: preserving stops rotting: the game needn't look after it
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: food: preserving stops rotting: the old freshness is gone from it
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: food: preserving stops rotting: it is still the same item, so it looks the same
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: food: preserved food feeds nobody but can be eaten: game:redmeat-cooked is in the game
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: food: preserved food feeds nobody but can be eaten: fresh cooked meat feeds
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: food: preserved food feeds nobody but can be eaten: preserved meat can still be eaten
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: food: preserved food feeds nobody but can be eaten: preserved meat gives no satiety
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: food: preserved food feeds nobody but can be eaten: preserved meat gives no health
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: food: preserved food feeds nobody but can be eaten: fresh meat still feeds after that
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: food: names and tooltips of preserved food: game:redmeat-raw is in the game
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: food: names and tooltips of preserved food: there are ways to preserve
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: food: names and tooltips of preserved food: wax: the name says so
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: food: names and tooltips of preserved food: wax: the name has its text
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: food: names and tooltips of preserved food: wax: the way has its text
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: food: names and tooltips of preserved food: wax: the tooltip has its texts
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: food: names and tooltips of preserved food: resin: the name says so
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: food: names and tooltips of preserved food: resin: the name has its text
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: food: names and tooltips of preserved food: resin: the way has its text
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: food: names and tooltips of preserved food: resin: the tooltip has its texts
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: food: names and tooltips of preserved food: formaldehyde: the name says so
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: food: names and tooltips of preserved food: formaldehyde: the name has its text
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: food: names and tooltips of preserved food: formaldehyde: the way has its text
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: food: names and tooltips of preserved food: formaldehyde: the tooltip has its texts
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: food: names and tooltips of preserved food: saltcure: the name says so
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: food: names and tooltips of preserved food: saltcure: the name has its text
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: food: names and tooltips of preserved food: saltcure: the way has its text
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: food: names and tooltips of preserved food: saltcure: the tooltip has its texts
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: food: the mod's items and the stages of poisoning have their texts: item-formaldehydeportion has a text
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: food: the mod's items and the stages of poisoning have their texts: item-curingsalt has a text
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: food: the mod's items and the stages of poisoning have their texts: toxicity-mild has a text
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: food: the mod's items and the stages of poisoning have their texts: toxicity-queasy has a text
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: food: the mod's items and the stages of poisoning have their texts: toxicity-retching has a text
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: food: the mod's items and the stages of poisoning have their texts: toxicity-poisoned has a text
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: food: the mod's items and the stages of poisoning have their texts: toxicity-severe has a text
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: food: the mod's items and the stages of poisoning have their texts: toxicity-lethal has a text
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: food: preserved and fresh food don't stack together: game:redmeat-raw is in the game
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: food: preserved and fresh food don't stack together: fresh meat doesn't go onto preserved meat
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: food: preserved and fresh food don't stack together: two alike preserved ones go together
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: handbook: preserved food opens the guide: there is an item game:redmeat-raw
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: handbook: preserved food opens the guide: preserved meat opens the guide
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: handbook: preserved food opens the guide: fresh meat doesn't
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: handbook: preserved food opens the guide: the game has a meal bowl
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: handbook: preserved food opens the guide: a preserved meal opens the guide
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: handbook: preserved copies get no pages: there is an item game:redmeat-raw
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: handbook: preserved copies get no pages: there is a list to try it with
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: handbook: preserved copies get no pages: a fresh and a preserved stack are in the list
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: handbook: preserved copies get no pages: one is left
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: handbook: preserved copies get no pages: it is the fresh one
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: handbook: the guide is there, with its text: the guide's file is there
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: handbook: the guide is there, with its text: its page code is the one we open
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: handbook: the guide is there, with its text: its text is there
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: recipes: wax and resin recipes are made: wax and resin are switched on in the settings
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: recipes: wax and resin recipes are made: there are wax recipes
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: recipes: wax and resin recipes are made: there are resin recipes
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: recipes: wax and resin recipes are made: the wax recipe for raw meat knows its ingredients
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: recipes: wax and resin recipes are made: the game has the wax recipe for raw meat
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: recipes: the game's own cheese waxing is left alone: game:redmeat-raw is in the game
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: recipes: the game's own cheese waxing is left alone: game:rawcheese-salted is in the game
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: recipes: the game's own cheese waxing is left alone: game:beeswax is in the game
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: recipes: the game's own cheese waxing is left alone: raw meat and beeswax are no other recipe's
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: recipes: the game's own cheese waxing is left alone: the game's cheese waxing is found
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: recipes: the game's own cheese waxing is left alone: it makes waxed cheese
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: recipes: the game's own cheese waxing is left alone: salted raw cheese was left out when the wax recipes were made
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: recipes: waxing makes a preserved copy of the same food: game:redmeat-raw is in the game
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: recipes: waxing makes a preserved copy of the same food: game:beeswax is in the game
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: recipes: waxing makes a preserved copy of the same food: the wax recipe for raw meat knows its ingredients
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: recipes: waxing makes a preserved copy of the same food: it takes the meat
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: recipes: waxing makes a preserved copy of the same food: it takes the beeswax
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: recipes: waxing makes a preserved copy of the same food: it makes something
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: recipes: waxing makes a preserved copy of the same food: it makes the same item
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: recipes: waxing makes a preserved copy of the same food: what it makes is preserved with wax
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: recipes: waxing makes a preserved copy of the same food: what was written on the meat is still on it
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: recipes: preserved food is refused: refusing is switched on in the settings
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: recipes: preserved food is refused: game:redmeat-raw is in the game
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: recipes: preserved food is refused: game:grain-spelt is in the game
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: recipes: preserved food is refused: the wax recipe for raw meat knows its ingredients
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: recipes: preserved food is refused: the recipe takes fresh meat
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: recipes: preserved food is refused: the recipe refuses preserved meat
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: recipes: preserved food is refused: preserved meat can't be ground
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: recipes: preserved food is refused: fresh grain can be ground
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: recipes: preserved food is refused: preserved grain can't be ground
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: toxicity: it goes from vomiting to lethal: nothing happens below the first stage
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: toxicity: it goes from vomiting to lethal: there is a first stage
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: toxicity: it goes from vomiting to lethal: there is a last stage
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: toxicity: it goes from vomiting to lethal: the first stage doesn't poison
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: toxicity: it goes from vomiting to lethal: the first stage is vomiting
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: toxicity: it goes from vomiting to lethal: the last stage poisons more
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: toxicity: it wears off with time: 8 hours take one point off
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: toxicity: it wears off with time: it stops at zero
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: toxicity: it wears off with time: the part that does it is running
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: recipes: none of ours has another recipe's ingredients: all recipes are looked at
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: recipes: none of ours has another recipe's ingredients: the game has other recipes of two things
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: recipes: none of ours has another recipe's ingredients: there are recipes of ours to compare
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: recipes: none of ours has another recipe's ingredients: each of ours is made of two things
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: recipes: none of ours has another recipe's ingredients: no other recipe has the same two
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: toxicity: it wears off with time: it comes to its end
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: toxicity: it goes from vomiting to lethal: it comes to its end
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: recipes: preserved food is refused: it comes to its end
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: recipes: waxing makes a preserved copy of the same food: it comes to its end
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: recipes: none of ours has another recipe's ingredients: it comes to its end
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: recipes: the game's own cheese waxing is left alone: it comes to its end
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: recipes: wax and resin recipes are made: it comes to its end
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: handbook: the guide is there, with its text: it comes to its end
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: handbook: preserved copies get no pages: it comes to its end
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: handbook: preserved food opens the guide: it comes to its end
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: food: preserved and fresh food don't stack together: it comes to its end
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: food: the mod's items and the stages of poisoning have their texts: it comes to its end
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: food: names and tooltips of preserved food: it comes to its end
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: food: preserved food feeds nobody but can be eaten: it comes to its end
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: food: preserving stops rotting: it comes to its end
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: food: what counts as food: it comes to its end
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: food: the items the mod needs are loaded: it comes to its end
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: food: the mod's changes to the game are in place: it comes to its end
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor sync: the creative fingerprint counts the foods with our tabs: it comes to its end
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor sync: facts sent along with the check-up are compared: it comes to its end
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor sync: lists that were put back agree, and a card says so: it comes to its end
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor sync: what differs on a player's game is told: it comes to its end
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor sync: a player's game with the same facts agrees: it comes to its end
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor fixes: a fix through the doctor's event: it comes to its end
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor fixes: curing all works, and what there isn't is refused: it comes to its end
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor fixes: the methods are switched on: it comes to its end
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor fixes: mistyped entries are dropped from the food lists: it comes to its end
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor fixes: a setting goes back to its default, and the old file is kept: it comes to its end
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor settings: what makes no sense is found: it comes to its end
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor file: vintagedoctor.json names the settings file and its known problems: it comes to its end
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor words: every reason and part of the mod has a text: it comes to its end
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor page: an item there isn't: it comes to its end
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor page: an item's page: it comes to its end
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor page: the whole page: it comes to its end
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor page: it is offered with a question: it comes to its end
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor cards: about one item: it comes to its end
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor cards: the check-up: it comes to its end
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: decoration: other food only goes on the ground preserved: it comes to its end
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: decoration: food the game allows on the ground stays as it was: it comes to its end
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: decoration: all preserved food can go on the ground: it comes to its end
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: decoration: shelves take preserved food they refuse fresh: it comes to its end
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: decoration: a meal bowl is preserved through what is in it: it comes to its end
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: creative: the server can ask for a food's handbook stacks: it comes to its end
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: creative: the lists don't depend on the settings: it comes to its end
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: creative: building the lists again gives the same: it comes to its end
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: creative: food is in our tabs and still in its own: it comes to its end
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: creative: each way to preserve has a tab with a name: it comes to its end
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: doctor installed: its pages show what Embalmed Eats gives them: it comes to its end
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: command: check prints what passed: it comes to its end
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: command: help lists every command: it comes to its end
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: barrel: formaldehyde and curing salt can be made: it comes to its end
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: barrel: too little formaldehyde is refused: it comes to its end
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: barrel: food cured with salt and lime is preserved: it comes to its end
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST ok: barrel: food soaked in formaldehyde is preserved: it comes to its end
+1.1.2027 18:08:50 [Notification] [Embalmed Eats] SELFTEST PASS (517/517)
+1.1.2027 18:08:52 [Notification] Handling Console Command /doctor mod embalmedeats
+1.1.2027 18:08:52 [Notification] == Embalmed Eats ==
+• Embalmed Eats 1.2.4, by demonic69
+  Mod id embalmedeats; Code mod; runs on: Universal; file EmbalmedEats_v1.2.4.zip
+  Preserve any food (vanilla or modded) as permanent decoration. Embalmed food never rots and keeps its original look, but eating it is a very bad idea. Methods: formaldehyde barrel soak, salt & lime barrel cure, wax dipping and resin lacquer.
+  Its website (https://github.com/Comp-any/Embalmed-Eats) Find Embalmed Eats on the Mod DB (https://mods.vintagestory.at/list/mod?text=Embalmed%20Eats)
+✓ Everything it needs is there (2).
+  The game: wants 1.22.0 or newer, this is 1.22.7
+  Survival Mode: wants * or newer, 1.22.7 is installed
+Needed by: Embalmed Eats Tests
+✓ In the game from this mod: 0 blocks, 2 items, 0 creatures.
+✓ Its config file(s) read fine: embalmedeats.json
+  If the mod acts oddly after an update, an old config is a common reason: starting it afresh puts every setting back to the mod's defaults (the old file is kept in the doctor's backups).
+  Start embalmedeats.json afresh (the old one is kept) (/doctor fix doctor:reset-config embalmedeats.json)
+• It changes the game's code in 48 place(s), 0 of them shared with other mods
+  BarrelRecipe.TryCraftNow: runs before it
+  BlockContainer.RequiresTransitionableTicking: runs before it
+  BlockContainer.UpdateAndGetTransitionStates: runs before it
+  BlockCookedContainer.UpdateAndGetTransitionStates: runs before it
+  BlockCookedContainerBase.HandbookPageCodeForStack: runs after it
+  BlockCookingContainer.CanSmelt: runs before it
+  BlockCrock.HandbookPageCodeForStack: runs after it
+  BlockCrock.UpdateAndGetTransitionStates: runs before it
+  BlockEntityBarrel.FindMatchingRecipe: runs after it
+  BlockEntityDisplay.applyDefaultTranforms: runs after it
+  BlockEntityDisplayCase.OnInteract: runs before it
+  BlockEntityGroundStorage.OnPlayerInteractStart: runs before it
+  ... and 36 more
+  Mods patch the game's own code where it offers no other way in. It is normal, but it is also what breaks first when the game updates, and two mods patching the same place can get in each other's way.
+• Nothing out of the ordinary in what Embalmed Eats is able to do
+  Read from the mod's files, without running them. These are things its code can do, not things it did wrong: many good mods open a web page or start a program.
+
+== Checks from your mods ==
+✓ Embalmed Eats: All 48 of its changes to the game are in place
+  They are what stop preserved food rotting, feeding you and going into recipes, and what let it go on shelves, in display cases and on the ground.
+✓ Embalmed Eats: It can preserve 667 kinds of food (0 of them from other mods)
+  The game: 667
+  57 foods that normally can't go on the ground can once preserved
+  Embalmed Eats' page (/doctor embalmedeats)
+✓ Embalmed Eats: All 4 switched-on preserving methods work
+  Wax dipping: 1 Beeswax per food in the crafting grid (666 recipes)
+  Wax dipping: no recipe for 1 food(s), because another recipe already makes something from the same two things (the grid can offer only one; they can still be preserved the other ways): Raw cheese (salted) + Beeswax already make Raw cheese (waxed)
+  Resin lacquer: 1 Resin per food in the crafting grid (667 recipes)
+  Formaldehyde: 0.25 L of solution per food, sealed for 48 hours
+  Salt and lime cure: 1 curing salt per food, sealed for 120 hours
+
+== Errors and warnings from Embalmed Eats ==
+✓ Nothing from Embalmed Eats in the log this session.
+• Log deep scan: it wrote 1 kind(s) of ordinary line(s) that sound like trouble (1 line(s))
+  [Embalmed Eats] SELFTEST ok: barrel: too little formaldehyde is refused: there is an item embalmedeats:formaldehydeportion
+  The mod didn't mark these as errors, so they may be nothing: a setting it filled in by itself, something it skipped on purpose. They are worth a look when the mod misbehaves.
+  Log deep scan: Embalmed Eats (/doctor deepscan embalmedeats)
+
+== Next ==
+Switch Embalmed Eats off (/doctor fix doctor:disable-mod embalmedeats) A report about Embalmed Eats (/doctor bugreport embalmedeats) What would be lost without Embalmed Eats? (/doctor without embalmedeats) Every mod at a glance (/doctor mods) Back to the check-up (/doctor)
+Saved to ModData/vintagedoctor/last-report-server.txt
+1.1.2027 18:09:00 [Notification] Handling Console Command /stop 
+1.1.2027 18:09:00 [Notification] Message to all in group 0: Console Admin commenced a server shutdown
+1.1.2027 18:09:00 [Event] Console Admin shuts down server.
+1.1.2027 18:09:00 [Notification] Server stop requested, begin shutdown sequence. Stop reason: Shutdown via server command
+1.1.2027 18:09:00 [Notification] Server ticking has been suspended
+1.1.2027 18:09:00 [Notification] Entering runphase Shutdown
+1.1.2027 18:09:01 [Event] Mods and systems notified, now saving everything...
+1.1.2027 18:09:01 [Event] It pauses.
+1.1.2027 18:09:01 [Event] One last gaze...
+1.1.2027 18:09:01 [Event] Saved player world data...
+1.1.2027 18:09:01 [Event] Saved map regions...
+1.1.2027 18:09:01 [Event] Then all goes quiet...
+1.1.2027 18:09:01 [Event] Saved map chunks...
+1.1.2027 18:09:01 [Event] The waters recede...
+1.1.2027 18:09:01 [Event] Saved loaded chunks...
+1.1.2027 18:09:01 [Event] The mountains fade...
+1.1.2027 18:09:01 [Event] The dark settles in.
+1.1.2027 18:09:01 [Event] Saved generating chunks...
+1.1.2027 18:09:01 [Event] Saved savegamedata...2
+1.1.2027 18:09:01 [Event] World saved! Saved 0 chunks, 0 mapchunks, 16 mapregions.
+1.1.2027 18:09:01 [Event] It sighs...
+1.1.2027 18:09:01 [Event] Shutting down 10 server threads... 
+1.1.2027 18:09:01 [Event] Killed console thread
+1.1.2027 18:09:01 [Event] Alone again...
+1.1.2027 18:09:01 [Event] All threads gracefully shut down
+1.1.2027 18:09:01 [Event] Time to rest.
+1.1.2027 18:09:01 [Event] Doing last tick...
+1.1.2027 18:09:01 [Event] Stopped the server!
+1.1.2027 18:09:01 [Notification] Shut down command executed
