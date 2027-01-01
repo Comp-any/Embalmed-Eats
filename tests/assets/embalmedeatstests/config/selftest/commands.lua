@@ -25,6 +25,10 @@ test("command: check prints what passed", function()
   local said = typed("/embalmedeats check")
   check("it prints a check that passed", has(said, "[ok] "), said.Text)
   check("it has all its texts", said.Missing == nil, said.Missing)
+  -- Chat and the console are drawn by the game, whose font may have no ticks, arrows or warning signs
+  for name, mark in pairs({ tick = "\u{2713}", warning = "\u{26A0}", cross = "\u{2716}", arrow = "\u{2192}" }) do
+    check("no " .. name .. " in it, which the game can't draw everywhere", not has(said, mark), said.Text)
+  end
 end)
 
 -- These pages are only there in the round beside Vintage Doctor; smoke.sh fails by itself when that round has no doctor.
